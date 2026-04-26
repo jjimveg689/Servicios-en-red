@@ -1,0 +1,2415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260426133644U1QMLA</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604261336441BTHIX</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Gamificando los servicios en red</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Joaquín L. Jiménez Vega</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>La idea es que el alumno tome una primera toma de contacto con los distintos protocolos y/o servicios con los que se trabajará en el curso, la utilidad de los mismos e incluso detalles adicionales como el puerto por defecto a través del cual trabajan. Se trata de una primera aproximación a los distintos servicios y una vez vistos reforzarlo mediante una metodología basada en gamificación como por ejemplo un juego de cartas.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777188998351</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>9bfbe568-99bb-46ba-8f3e-ae3d62631039</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Bienvenida</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Bienvenida</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Bienvenida</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>9bfbe568-99bb-46ba-8f3e-ae3d62631039</odePageId>
+      <odeBlockId>block-1777189120563-fjwtzq7u3</odeBlockId>
+      <blockName>Bienvenido al REA &quot;Gamificando los servicios en red&quot;</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>9bfbe568-99bb-46ba-8f3e-ae3d62631039</odePageId>
+          <odeBlockId>block-1777189120563-fjwtzq7u3</odeBlockId>
+          <odeIdeviceId>idevice-1777189120560-bhjrlf150</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #fdfdfd;
+            --text-color: #333;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--primary-color);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+        .header h1 {
+            color: var(--primary-color);
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .servicio {
+            margin-bottom: 25px;
+            padding: 15px;
+            border-left: 5px solid var(--accent-color);
+            background-color: #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .servicio h2 {
+            margin-top: 0;
+            color: var(--accent-color);
+            font-size: 1.4rem;
+        }
+        .servicio p {
+            margin-bottom: 0;
+        }
+    </style>
+<div class="container">
+<div class="header">
+<h1>Servicios en Red: Introducción</h1>
+<p>Módulo de 2º SMR (Sistemas Microinformáticos y Redes)</p>
+</div>
+<div class="servicio">
+<h2>Servicio DHCP</h2>
+<p>Es el servicio encargado de automatizar la configuración de red de los equipos cliente, asignando direcciones IP y otros parámetros de forma dinámica para evitar conflictos y centralizar la gestión.</p>
+</div>
+<div class="servicio">
+<h2>Servicio DNS</h2>
+<p>Es el sistema que permite asociar nombres fáciles de recordar (dominios) con las direcciones IP numéricas de los servidores, facilitando la navegación y localización de recursos en la red.</p>
+</div>
+<div class="servicio">
+<h2>Servicio Web</h2>
+<p>Servicio basado en el modelo cliente-servidor que permite el almacenamiento, gestión y visualización de contenidos y aplicaciones a través del protocolo de transferencia de hipertexto.</p>
+</div>
+<div class="servicio">
+<h2>Servicio FTP</h2>
+<p>Protocolo diseñado específicamente para la transferencia de archivos entre sistemas conectados a una red, permitiendo subir, descargar y administrar ficheros de forma remota.</p>
+</div>
+<div class="servicio">
+<h2>Servicio de Correo Electrónico</h2>
+<p>Conjunto de protocolos y aplicaciones que permiten el intercambio de mensajes digitales entre usuarios, gestionando tanto el envío y transporte como el almacenamiento y recepción de los mismos.</p>
+</div>
+<div class="servicio">
+<h2>Servicio de Acceso Remoto</h2>
+<p>Permite a un usuario interactuar con un ordenador o servidor desde una ubicación distinta, gestionando el sistema como si estuviera físicamente frente a él.</p>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777189120560-bhjrlf150","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        :root {\n            --primary-color: #2c3e50;\n            --accent-color: #3498db;\n            --bg-color: #fdfdfd;\n            --text-color: #333;\n        }\n        body {\n            font-family: 'Segoe UI', Arial, sans-serif;\n            background-color: var(--bg-color);\n            color: var(--text-color);\n            line-height: 1.6;\n            margin: 0;\n            padding: 20px;\n        }\n        .header {\n            text-align: center;\n            border-bottom: 2px solid var(--primary-color);\n            margin-bottom: 30px;\n            padding-bottom: 10px;\n        }\n        .header h1 {\n            color: var(--primary-color);\n            margin: 0;\n        }\n        .container {\n            max-width: 800px;\n            margin: 0 auto;\n        }\n        .servicio {\n            margin-bottom: 25px;\n            padding: 15px;\n            border-left: 5px solid var(--accent-color);\n            background-color: #fff;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.05);\n        }\n        .servicio h2 {\n            margin-top: 0;\n            color: var(--accent-color);\n            font-size: 1.4rem;\n        }\n        .servicio p {\n            margin-bottom: 0;\n        }\n    </style>\n<div class=\"container\">\n<div class=\"header\">\n<h1>Servicios en Red: Introducción</h1>\n<p>Módulo de 2º SMR (Sistemas Microinformáticos y Redes)</p>\n</div>\n<div class=\"servicio\">\n<h2>Servicio DHCP</h2>\n<p>Es el servicio encargado de automatizar la configuración de red de los equipos cliente, asignando direcciones IP y otros parámetros de forma dinámica para evitar conflictos y centralizar la gestión.</p>\n</div>\n<div class=\"servicio\">\n<h2>Servicio DNS</h2>\n<p>Es el sistema que permite asociar nombres fáciles de recordar (dominios) con las direcciones IP numéricas de los servidores, facilitando la navegación y localización de recursos en la red.</p>\n</div>\n<div class=\"servicio\">\n<h2>Servicio Web</h2>\n<p>Servicio basado en el modelo cliente-servidor que permite el almacenamiento, gestión y visualización de contenidos y aplicaciones a través del protocolo de transferencia de hipertexto.</p>\n</div>\n<div class=\"servicio\">\n<h2>Servicio FTP</h2>\n<p>Protocolo diseñado específicamente para la transferencia de archivos entre sistemas conectados a una red, permitiendo subir, descargar y administrar ficheros de forma remota.</p>\n</div>\n<div class=\"servicio\">\n<h2>Servicio de Correo Electrónico</h2>\n<p>Conjunto de protocolos y aplicaciones que permiten el intercambio de mensajes digitales entre usuarios, gestionando tanto el envío y transporte como el almacenamiento y recepción de los mismos.</p>\n</div>\n<div class=\"servicio\">\n<h2>Servicio de Acceso Remoto</h2>\n<p>Permite a un usuario interactuar con un ordenador o servidor desde una ubicación distinta, gestionando el sistema como si estuviera físicamente frente a él.</p>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777190105832-1tsiwlmoc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Información protección de datos personales y garantías de derechos digitales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Información protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777190105832-1tsiwlmoc</odePageId>
+      <odeBlockId>block-1777190122183-iet23n7o8</odeBlockId>
+      <blockName>Información sobre protección de datos personales y garantías de derechos digitales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777190105832-1tsiwlmoc</odePageId>
+          <odeBlockId>block-1777190122183-iet23n7o8</odeBlockId>
+          <odeIdeviceId>idevice-1777190122180-5hazoct8u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A la hora de realizar tus trabajos digitales, recuerda que deben enmarcase dentro de alguna de las siguientes categorías</p>
+<p>https://canva.link/lyx2dy03k6dqtjt</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777190122180-5hazoct8u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A la hora de realizar tus trabajos digitales, recuerda que deben enmarcase dentro de alguna de las siguientes categorías</p>\n<p>https://canva.link/lyx2dy03k6dqtjt</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777190726034-1x76wr6x3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción del producto final que deberá elaborar el alumnado</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción del producto final que deberá elaborar el alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Descripción del producto final que deberá elaborar el alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777190726034-1x76wr6x3</odePageId>
+      <odeBlockId>block-1777190735617-9ya7hwtvb</odeBlockId>
+      <blockName>Descripción del producto final que deberá elaborar el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777190726034-1x76wr6x3</odePageId>
+          <odeBlockId>block-1777190735617-9ya7hwtvb</odeBlockId>
+          <odeIdeviceId>idevice-1777190735615-93z7xpehu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Deberás utilizar Canva para la elaboración de tu producto final. </p>
+<p>Habitualmente ya usamos herramientas digitales como es Moodle Centros donde tenéis el material y las actividades a entregar, pero no se ha definido aún ninguna herramienta que permita la elaboración de trabajos, presentaciones o documentos de forma digital. </p>
+<p>Canva es una herramienta muy intuitiva y visual, que funciona fácilmente arrastrando y soltando elementos. La herramienta ofrece cientos de plantillas, lo cual también es una ventaja desde el punto de vista que permite al alumnado centrarse en el contenido del documento a generar y no tanto en su aspecto que ya de por si será atractivo y cuidado.</p>
+<p>Al tratarse de un módulo eminentemente práctico, la idea es que los manuales de usuario y documentación que generéis, lo hagáis todos usando la misma herramienta, que en este caso es la ya propuesta Canva.</p>
+<p>Una vez generado el documento, compartidlo desde la misma tarea que se abre en Moodle Centros. Para evitar que hubiera problemas, también sería bueno que realicéis una exportación en PDF que se adjuntara a la misma tarea propuesta.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777190735615-93z7xpehu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Deberás utilizar Canva para la elaboración de tu producto final. </p>\n<p>Habitualmente ya usamos herramientas digitales como es Moodle Centros donde tenéis el material y las actividades a entregar, pero no se ha definido aún ninguna herramienta que permita la elaboración de trabajos, presentaciones o documentos de forma digital. </p>\n<p>Canva es una herramienta muy intuitiva y visual, que funciona fácilmente arrastrando y soltando elementos. La herramienta ofrece cientos de plantillas, lo cual también es una ventaja desde el punto de vista que permite al alumnado centrarse en el contenido del documento a generar y no tanto en su aspecto que ya de por si será atractivo y cuidado.</p>\n<p>Al tratarse de un módulo eminentemente práctico, la idea es que los manuales de usuario y documentación que generéis, lo hagáis todos usando la misma herramienta, que en este caso es la ya propuesta Canva.</p>\n<p>Una vez generado el documento, compartidlo desde la misma tarea que se abre en Moodle Centros. Para evitar que hubiera problemas, también sería bueno que realicéis una exportación en PDF que se adjuntara a la misma tarea propuesta.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777194872248-s7nysx78j</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas con las que trabajaremos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas con las que trabajaremos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777194872248-s7nysx78j</odePageId>
+      <odeBlockId>block-1777195984593-feghctr0v</odeBlockId>
+      <blockName>Curación - Herramientas y material disponible</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777194872248-s7nysx78j</odePageId>
+          <odeBlockId>block-1777195984593-feghctr0v</odeBlockId>
+          <odeIdeviceId>idevice-1777195984591-jwjt52g6v</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para poder seguir esta primera unidad, vamos a tener disponibles y trabajaremos con los siguientes recursos, herramientas y material</p>
+<p><a href="https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa">https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa</a></p>
+<p><a href="https://www.symbaloo.com/shared/AAAAB4h_wKsAA42AShUf8g==">https://www.symbaloo.com/shared/AAAAB4h_wKsAA42AShUf8g==</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777195984591-jwjt52g6v","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para poder seguir esta primera unidad, vamos a tener disponibles y trabajaremos con los siguientes recursos, herramientas y material</p>\n<p><a href=\"https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa\">https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa</a></p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAB4h_wKsAA42AShUf8g==\">https://www.symbaloo.com/shared/AAAAB4h_wKsAA42AShUf8g==</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777196798039-k2yw2ya5u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Cronología y planificación temporal</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Cronología y planificación temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777196798039-k2yw2ya5u</odePageId>
+      <odeBlockId>block-1777196803541-nykw23j1t</odeBlockId>
+      <blockName>Cronología y planificación temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777196798039-k2yw2ya5u</odePageId>
+          <odeBlockId>block-1777196803541-nykw23j1t</odeBlockId>
+          <odeIdeviceId>idevice-1777196803540-82yl3b1a1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Vamos a seguir la siguiente cronología en clase</p>
+<p>https://canva.link/iyej2c4x0xb46a8</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777196803540-82yl3b1a1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Vamos a seguir la siguiente cronología en clase</p>\n<p>https://canva.link/iyej2c4x0xb46a8</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777197651492-jylq8napd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación asociados</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación asociados</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Criterios de evaluación asociados</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777197651492-jylq8napd</odePageId>
+      <odeBlockId>block-1777197655699-a46g0bl25</odeBlockId>
+      <blockName>Criterios de evaluación asociados</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777197651492-jylq8napd</odePageId>
+          <odeBlockId>block-1777197655699-a46g0bl25</odeBlockId>
+          <odeIdeviceId>idevice-1777197655697-tejczmojb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="container">
+<div class="instructions">
+<p>Criterios de evaluación asociados</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>TAREA</th>
+<th>CRITERIO DE EVALUACIÓN</th>
+<th>AGRUPAMIENTO</th>
+<th>TIEMPO APROXIMADO </th>
+<th>HERRAMIENTA QUE SE LE SUGERIRÁ AL ALUMNADO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reconocer el funcionamiento del protocolo DHCP</td>
+<td>RA1 – CE a</td>
+<td>Clase completa – Individual</td>
+<td>1 jornada</td>
+<td>Canva</td>
+</tr>
+<tr>
+<td>Reconocer el funcionamiento del protocolo DNS</td>
+<td>RA2 – CE a</td>
+<td>Parejas</td>
+<td>2 jornadas/td&gt;</td>
+<td>Presentación Genially y Googledocs para simulación del comportamiento en parejas a partir del contenido de la herramienta https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/mlNDZ3Or77OEZznG</td>
+</tr>
+<tr>
+<td>Reconocimiento del servicio FTP e instalación de cliente típico</td>
+<td>RA2 – CE a, CE g</td>
+<td>Clase completa - Individual</td>
+<td>2 jornadas</td>
+<td>Canva para preparar la presentación, el contenido del Padlet https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/4b3zaMp7oO4gW2j7 y el propio software</td>
+</tr>
+<tr>
+<td>Reconoce el funcionamiento de los servicios de correo</td>
+<td>RA 3 – CE a</td>
+<td>Clase completa – Individual</td>
+<td>1 jornada</td>
+<td>Canva a partir del material en Padlet</td>
+</tr>
+<tr>
+<td>Instala un servicio de correo electrónico</td>
+<td>RA 3 – CE b</td>
+<td>Clase completa – Individual</td>
+<td>1 jornada</td>
+<td>https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/BJkrQA9DYxr2QEge y el propio software HmailServer referido en https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/lkROZPp5jJANZjMg</td>
+</tr>
+<tr>
+<td>Reconoce el funcionamiento de los servicios HTTP</td>
+<td>RA 5 – CE a</td>
+<td>Clase completa – Individual</td>
+<td>1 jornada</td>
+<td>Realizar una presentación Canva a partir del contenido Padlet</td>
+</tr>
+<tr>
+<td>Reconoce los mensajes y los códigos transmitidos por el protocolo</td>
+<td>RA 5 – CE a</td>
+<td>Parejas</td>
+<td>1 jornada</td>
+<td>Documento Googledocs a partir de la experiencia obtenida practicando con https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/BJkrQA9Dq5kgQEge y https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/do3MQJwjN9g8Z15w</td>
+</tr>
+<tr>
+<td>Reconoce los métodos de acceso y administración remota</td>
+<td>RA 6 – CE a</td>
+<td>Clase completa – Individual</td>
+<td>1 jornada</td>
+<td>Material Padlet</td>
+</tr>
+</tbody>
+</table>
+</div>
+<style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+            --border-color: #dee2e6;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h2 {
+            color: var(--primary-color);
+            margin-top: 30px;
+        }
+        .instructions {
+            background-color: #e8f4f8;
+            padding: 15px 20px;
+            border-left: 5px solid var(--secondary-color);
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+        .instructions p {
+            margin: 5px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f1f3f5;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #fcfcfc;
+        }
+        .faq-section {
+            background-color: #fffaf0;
+            padding: 20px;
+            border: 1px solid #f5deb3;
+            border-radius: 8px;
+        }
+        .faq-section ul {
+            padding-left: 20px;
+        }
+        .faq-section li {
+            margin-bottom: 10px;
+        }
+    </style>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777197655697-tejczmojb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"container\">\n<div class=\"instructions\">\n<p>Criterios de evaluación asociados</p>\n</div>\n<table>\n<thead>\n<tr>\n<th>TAREA</th>\n<th>CRITERIO DE EVALUACIÓN</th>\n<th>AGRUPAMIENTO</th>\n<th>TIEMPO APROXIMADO </th>\n<th>HERRAMIENTA QUE SE LE SUGERIRÁ AL ALUMNADO</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Reconocer el funcionamiento del protocolo DHCP</td>\n<td>RA1 – CE a</td>\n<td>Clase completa – Individual</td>\n<td>1 jornada</td>\n<td>Canva</td>\n</tr>\n<tr>\n<td>Reconocer el funcionamiento del protocolo DNS</td>\n<td>RA2 – CE a</td>\n<td>Parejas</td>\n<td>2 jornadas/td&gt;</td>\n<td>Presentación Genially y Googledocs para simulación del comportamiento en parejas a partir del contenido de la herramienta https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/mlNDZ3Or77OEZznG</td>\n</tr>\n<tr>\n<td>Reconocimiento del servicio FTP e instalación de cliente típico</td>\n<td>RA2 – CE a, CE g</td>\n<td>Clase completa - Individual</td>\n<td>2 jornadas</td>\n<td>Canva para preparar la presentación, el contenido del Padlet https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/4b3zaMp7oO4gW2j7 y el propio software</td>\n</tr>\n<tr>\n<td>Reconoce el funcionamiento de los servicios de correo</td>\n<td>RA 3 – CE a</td>\n<td>Clase completa – Individual</td>\n<td>1 jornada</td>\n<td>Canva a partir del material en Padlet</td>\n</tr>\n<tr>\n<td>Instala un servicio de correo electrónico</td>\n<td>RA 3 – CE b</td>\n<td>Clase completa – Individual</td>\n<td>1 jornada</td>\n<td>https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/BJkrQA9DYxr2QEge y el propio software HmailServer referido en https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/lkROZPp5jJANZjMg</td>\n</tr>\n<tr>\n<td>Reconoce el funcionamiento de los servicios HTTP</td>\n<td>RA 5 – CE a</td>\n<td>Clase completa – Individual</td>\n<td>1 jornada</td>\n<td>Realizar una presentación Canva a partir del contenido Padlet</td>\n</tr>\n<tr>\n<td>Reconoce los mensajes y los códigos transmitidos por el protocolo</td>\n<td>RA 5 – CE a</td>\n<td>Parejas</td>\n<td>1 jornada</td>\n<td>Documento Googledocs a partir de la experiencia obtenida practicando con https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/BJkrQA9Dq5kgQEge y https://padlet.com/jjimveg689/servicios-en-red-g6n6ys6qwl5tzyqa/wish/do3MQJwjN9g8Z15w</td>\n</tr>\n<tr>\n<td>Reconoce los métodos de acceso y administración remota</td>\n<td>RA 6 – CE a</td>\n<td>Clase completa – Individual</td>\n<td>1 jornada</td>\n<td>Material Padlet</td>\n</tr>\n</tbody>\n</table>\n</div>\n<style>\n        :root {\n            --primary-color: #2c3e50;\n            --secondary-color: #3498db;\n            --bg-color: #f8f9fa;\n            --text-color: #333;\n            --border-color: #dee2e6;\n        }\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background-color: var(--bg-color);\n            color: var(--text-color);\n            line-height: 1.6;\n            margin: 0;\n            padding: 20px;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            background: #fff;\n            padding: 30px;\n            border-radius: 8px;\n            box-shadow: 0 4px 6px rgba(0,0,0,0.05);\n        }\n        h1 {\n            color: var(--primary-color);\n            border-bottom: 2px solid var(--secondary-color);\n            padding-bottom: 10px;\n            margin-top: 0;\n        }\n        h2 {\n            color: var(--primary-color);\n            margin-top: 30px;\n        }\n        .instructions {\n            background-color: #e8f4f8;\n            padding: 15px 20px;\n            border-left: 5px solid var(--secondary-color);\n            margin-bottom: 25px;\n            border-radius: 4px;\n        }\n        .instructions p {\n            margin: 5px 0;\n        }\n        table {\n            width: 100%;\n            border-collapse: collapse;\n            margin-bottom: 30px;\n        }\n        th, td {\n            border: 1px solid var(--border-color);\n            padding: 12px;\n            text-align: left;\n            vertical-align: top;\n        }\n        th {\n            background-color: #f1f3f5;\n            color: var(--primary-color);\n            font-weight: 600;\n        }\n        tr:nth-child(even) {\n            background-color: #fcfcfc;\n        }\n        .faq-section {\n            background-color: #fffaf0;\n            padding: 20px;\n            border: 1px solid #f5deb3;\n            border-radius: 8px;\n        }\n        .faq-section ul {\n            padding-left: 20px;\n        }\n        .faq-section li {\n            margin-bottom: 10px;\n        }\n    </style>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777198591257-5pguz235w</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777198591257-5pguz235w</odePageId>
+      <odeBlockId>block-1777198618633-lrion46sf</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777198591257-5pguz235w</odePageId>
+          <odeBlockId>block-1777198618633-lrion46sf</odeBlockId>
+          <odeIdeviceId>idevice-1777198618632-4dfo7nswo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se trata de un módulo eminentemente práctico.<br /></p>
+<p>Esta primera unidad nos sirve a modo de introducción en la que se tratan todos los servicios que se verán en el módulo. Posteriormente, cada una de las unidades propias tendrán un componente eminentemente práctico.</p>
+<p>Por ello, los instrumentos de evaluación que pretendo utilizar son los siguientes:<br /></p>
+<ol>
+<li>Prueba práctica<br />Se trata de una enseñanza eminentemente práctica en la que el alumnado debe demostrar su destreza y habilidades en supuestos prácticos que encontrarán en la empresa y/o mundo real. A partir de una situación concreta, el servicio que se trabaja en esa unidad y todo el material con el que se ha dotado al alumnado a través de la Moodle, deberá resolver un problema en el que dicho servicio deberá funcionar. Las herramientas con las que se dota al alumnado será la documentación y un ordenador. El enunciado de la práctica se proporcionará a través del Moodle, pero tendremos una versión disponible por si no hubiera conexión. El software necesario para realizar la práctica está disponible en Internet. Se dispondrá también de una copia por parte del profesor por si no hubiera conexión. Las tareas pueden realizarse todas en un entorno local sin necesidad de conexión al exterior. Se dará más apoyo a aquellos alumnos que tengan más dificultades. Diariamente se revisará el trabajo realizado para dar soporte a aquellos que tenga más dificultades a la hora de realizar la práctica. Se tendrán también preparadas prácticas adicionales para aquellos alumnos que las realicen más rápidamente.</li>
+<li>Rúbricas. Cada prueba práctica irá acompañada de una rúbrica. El alumno debe conocer qué es lo que se espera de la ejecución de la prueba práctica anterior y el docente debe poder evaluar la consecución de la prueba práctica de forma objetiva. Uno de los éxitos de la prueba práctica anterior es su consecución y correcta ejecución, pero hay muchos más valores que deben y pueden valorarse a través de una rúbrica como por ejemplo la limpieza y claridad en la exposición, la consulta de documentación oficial, etc. La rúbrica se les proporcionará a los alumnos con anterioridad para que tengan en cuenta cómo se les valorará.</li>
+<li>Registro anecdótico. Se trata de una observación. Al tratarse de enseñanza eminentemente práctica, no solo es suficiente con la consecución de los objetivos y el funcionamiento, sino que hay cuestiones que nos sirven para poder perfilar una calificación e incluso poder distinguir entre varios alumnos con el mismo objetivo conseguido. Supongamos que ambos han conseguido instalar el servicio y ha funcionado. Un registro anecdótico entendido como una observación nos puede ayudar a discriminar entre uno y otro en función de su trabajo, actitud, interés, preguntas que realiza, limpieza en la exposición y resultado, etc. El registro de actividades se realizará digitalmente a partir de unos ítems previamente establecidos y que los alumnos conocerán previamente. Se tendrá también una copia en el cuaderno del docente en caso de que haya algún problema con la copia digital.</li>
+<li>Pruebas escritas y/o cuestionarios. Si revisáramos los CE a conseguir en cada uno de los RAs, nos daríamos cuenta que no todos son posible conseguirlos de forma práctica. Aquí es donde (y de acuerdo a los CEs) se ve claramente que al tratarse de un contenido eminentemente teórica, el instrumento de evaluación que proponemos son las pruebas escritas y/o cuestionarios. Las preguntas de las pruebas escritas serán preferiblemente tipo test (como el ejemplo que se ha proporcionado) para facilitar la compresión por parte de todos los alumnos. Se utilizará un lenguaje directo y sencillo, sin complicaciones. Este tipo de pruebas se realizarán preferiblemente a través de Moodle Centros y como contingencia en caso de fallo o error de este, se tendrá una copia en papel similar a la proporcionada como ejemplo.</li>
+</ol>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777198618632-4dfo7nswo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se trata de un módulo eminentemente práctico.<br /></p>\n<p>Esta primera unidad nos sirve a modo de introducción en la que se tratan todos los servicios que se verán en el módulo. Posteriormente, cada una de las unidades propias tendrán un componente eminentemente práctico.</p>\n<p>Por ello, los instrumentos de evaluación que pretendo utilizar son los siguientes:<br /></p>\n<ol>\n<li>Prueba práctica<br />Se trata de una enseñanza eminentemente práctica en la que el alumnado debe demostrar su destreza y habilidades en supuestos prácticos que encontrarán en la empresa y/o mundo real. A partir de una situación concreta, el servicio que se trabaja en esa unidad y todo el material con el que se ha dotado al alumnado a través de la Moodle, deberá resolver un problema en el que dicho servicio deberá funcionar. Las herramientas con las que se dota al alumnado será la documentación y un ordenador. El enunciado de la práctica se proporcionará a través del Moodle, pero tendremos una versión disponible por si no hubiera conexión. El software necesario para realizar la práctica está disponible en Internet. Se dispondrá también de una copia por parte del profesor por si no hubiera conexión. Las tareas pueden realizarse todas en un entorno local sin necesidad de conexión al exterior. Se dará más apoyo a aquellos alumnos que tengan más dificultades. Diariamente se revisará el trabajo realizado para dar soporte a aquellos que tenga más dificultades a la hora de realizar la práctica. Se tendrán también preparadas prácticas adicionales para aquellos alumnos que las realicen más rápidamente.</li>\n<li>Rúbricas. Cada prueba práctica irá acompañada de una rúbrica. El alumno debe conocer qué es lo que se espera de la ejecución de la prueba práctica anterior y el docente debe poder evaluar la consecución de la prueba práctica de forma objetiva. Uno de los éxitos de la prueba práctica anterior es su consecución y correcta ejecución, pero hay muchos más valores que deben y pueden valorarse a través de una rúbrica como por ejemplo la limpieza y claridad en la exposición, la consulta de documentación oficial, etc. La rúbrica se les proporcionará a los alumnos con anterioridad para que tengan en cuenta cómo se les valorará.</li>\n<li>Registro anecdótico. Se trata de una observación. Al tratarse de enseñanza eminentemente práctica, no solo es suficiente con la consecución de los objetivos y el funcionamiento, sino que hay cuestiones que nos sirven para poder perfilar una calificación e incluso poder distinguir entre varios alumnos con el mismo objetivo conseguido. Supongamos que ambos han conseguido instalar el servicio y ha funcionado. Un registro anecdótico entendido como una observación nos puede ayudar a discriminar entre uno y otro en función de su trabajo, actitud, interés, preguntas que realiza, limpieza en la exposición y resultado, etc. El registro de actividades se realizará digitalmente a partir de unos ítems previamente establecidos y que los alumnos conocerán previamente. Se tendrá también una copia en el cuaderno del docente en caso de que haya algún problema con la copia digital.</li>\n<li>Pruebas escritas y/o cuestionarios. Si revisáramos los CE a conseguir en cada uno de los RAs, nos daríamos cuenta que no todos son posible conseguirlos de forma práctica. Aquí es donde (y de acuerdo a los CEs) se ve claramente que al tratarse de un contenido eminentemente teórica, el instrumento de evaluación que proponemos son las pruebas escritas y/o cuestionarios. Las preguntas de las pruebas escritas serán preferiblemente tipo test (como el ejemplo que se ha proporcionado) para facilitar la compresión por parte de todos los alumnos. Se utilizará un lenguaje directo y sencillo, sin complicaciones. Este tipo de pruebas se realizarán preferiblemente a través de Moodle Centros y como contingencia en caso de fallo o error de este, se tendrá una copia en papel similar a la proporcionada como ejemplo.</li>\n</ol>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199036710-9g6xpkg80</odePageId>
+  <odeParentPageId>page-1777198591257-5pguz235w</odeParentPageId>
+  <pageName>Ejemplo examen</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ejemplo examen</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199036710-9g6xpkg80</odePageId>
+      <odeBlockId>block-1777199041855-2lgillmxi</odeBlockId>
+      <blockName>Ejemplo examen</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199036710-9g6xpkg80</odePageId>
+          <odeBlockId>block-1777199041855-2lgillmxi</odeBlockId>
+          <odeIdeviceId>idevice-1777199041853-9lbmt4ssv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí puedes encontrar un ejemplo de uno de los exámenes que podremos hacer</p>
+<p>https://docs.google.com/document/d/1zkIuyILWdUDfPravF0Og3AK-UBcniW6Z/edit?usp=drive_link&amp;ouid=108817779619193247945&amp;rtpof=true&amp;sd=true</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199041853-9lbmt4ssv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí puedes encontrar un ejemplo de uno de los exámenes que podremos hacer</p>\n<p>https://docs.google.com/document/d/1zkIuyILWdUDfPravF0Og3AK-UBcniW6Z/edit?usp=drive_link&amp;ouid=108817779619193247945&amp;rtpof=true&amp;sd=true</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199097820-vb2t66tnz</odePageId>
+  <odeParentPageId>page-1777198591257-5pguz235w</odeParentPageId>
+  <pageName>Ejemplo rúbrica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ejemplo rúbrica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199097820-vb2t66tnz</odePageId>
+      <odeBlockId>block-1777199102751-r0825wxwf</odeBlockId>
+      <blockName>Ejemplo rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199097820-vb2t66tnz</odePageId>
+          <odeBlockId>block-1777199102751-r0825wxwf</odeBlockId>
+          <odeIdeviceId>idevice-1777199102749-xnbbgu7hu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Aquí tienes un ejemplo de una de las rúbricas que seguiremos</p>
+<p>https://docs.google.com/document/d/19mSfAh3V9bjn3H2d5TIEy-53KFxiQPBQ/edit?usp=drive_link&amp;ouid=108817779619193247945&amp;rtpof=true&amp;sd=true</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199102749-xnbbgu7hu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Aquí tienes un ejemplo de una de las rúbricas que seguiremos</p>\n<p>https://docs.google.com/document/d/19mSfAh3V9bjn3H2d5TIEy-53KFxiQPBQ/edit?usp=drive_link&amp;ouid=108817779619193247945&amp;rtpof=true&amp;sd=true</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199167257-vz3ir0nd6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Contenido de la Unidad</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Contenido de la Unidad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199167257-vz3ir0nd6</odePageId>
+      <odeBlockId>block-1777199189940-mn0rgyldw</odeBlockId>
+      <blockName>Contenido</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199167257-vz3ir0nd6</odePageId>
+          <odeBlockId>block-1777199189940-mn0rgyldw</odeBlockId>
+          <odeIdeviceId>idevice-1777199189938-czclujarf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --bg-color: #f8fafc;
+            --text-color: #1e293b;
+            --accent-color: #fbbf24;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.7;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: var(--primary-color);
+            text-align: center;
+            border-bottom: 3px solid var(--accent-color);
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+        }
+        .unit-list {
+            list-style: none;
+            padding: 0;
+        }
+        .unit-section {
+            margin-bottom: 30px;
+            padding-left: 20px;
+            border-left: 4px solid var(--primary-color);
+        }
+        .unit-section h2 {
+            margin: 0 0 10px 0;
+            color: var(--secondary-color);
+            font-size: 1.5rem;
+        }
+        .unit-section p {
+            margin: 0;
+        }
+        .service-badge {
+            display: inline-block;
+            background: #e2e8f0;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+        .game-box {
+            background-color: #fffbeb;
+            border: 2px dashed var(--accent-color);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        .conclusion {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #f1f5f9;
+            border-radius: 8px;
+            font-style: italic;
+        }
+    </style>
+<div class="container">
+<h1>Contenidos de la Unidad: Servicios en Red (2º SMR)</h1>
+<ul class="unit-list">
+<li class="unit-section">
+<h2>1. Introducción a los Servicios en Red</h2>
+<p>Visión general de la arquitectura cliente-servidor y el papel fundamental que juegan los servicios para la conectividad y gestión de redes modernas.</p>
+</li>
+<li class="unit-section">
+<h2>2. Servicio DHCP</h2>
+<p>Estudio del funcionamiento del protocolo para la asignación dinámica de direcciones IP y configuración de red.</p>
+<span class="service-badge">Herramienta: Canva</span></li>
+<li class="unit-section">
+<h2>3. Servicio DNS</h2>
+<p>Reconocimiento del sistema de nombres de dominio y su importancia en la resolución de nombres en la red.</p>
+<span class="service-badge">Herramientas: Genially / Googledocs</span></li>
+<li class="unit-section">
+<h2>4. Servicio FTP</h2>
+<p>Introducción a la transferencia de archivos y la instalación de clientes típicos para la gestión de ficheros remotos.</p>
+<span class="service-badge">Herramienta: Software Cliente FTP</span></li>
+<li class="unit-section">
+<h2>5. Servicio de Correo</h2>
+<p>Análisis de los protocolos de envío y recepción, así como la instalación de servidores de correo específicos.</p>
+<span class="service-badge">Herramienta: HmailServer</span></li>
+<li class="unit-section">
+<h2>6. Servicio HTTP</h2>
+<p>Comprensión del funcionamiento de los servicios web, mensajes y códigos transmitidos por el protocolo.</p>
+<span class="service-badge">Herramienta: Padlet / Canva</span></li>
+<li class="unit-section">
+<h2>7. Acceso y Administración Remota</h2>
+<p>Métodos para la gestión de sistemas a distancia, garantizando el control del servidor desde clientes remotos.</p>
+<span class="service-badge">Herramienta: Material de apoyo Padlet</span></li>
+</ul>
+<div class="game-box">
+<h2>🎮 Juego de Conceptos: Simulación de Comportamiento</h2>
+<p>Actividad interactiva en parejas utilizando Genially y Googledocs para simular el comportamiento de los protocolos y la resolución de peticiones en red, permitiendo entender de forma práctica la interacción cliente-servidor.</p>
+</div>
+<div class="conclusion">
+<h2>Conclusión</h2>
+<p>Esta unidad establece las bases teóricas y prácticas necesarias para que el alumnado identifique, instale y configure los servicios esenciales que permiten el funcionamiento de cualquier infraestructura de red profesional.</p>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199189938-czclujarf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        :root {\n            --primary-color: #2563eb;\n            --secondary-color: #1e40af;\n            --bg-color: #f8fafc;\n            --text-color: #1e293b;\n            --accent-color: #fbbf24;\n        }\n        body {\n            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;\n            background-color: var(--bg-color);\n            color: var(--text-color);\n            line-height: 1.7;\n            margin: 0;\n            padding: 40px 20px;\n        }\n        .container {\n            max-width: 900px;\n            margin: 0 auto;\n            background: white;\n            padding: 40px;\n            border-radius: 12px;\n            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);\n        }\n        h1 {\n            color: var(--primary-color);\n            text-align: center;\n            border-bottom: 3px solid var(--accent-color);\n            padding-bottom: 15px;\n            margin-bottom: 40px;\n        }\n        .unit-list {\n            list-style: none;\n            padding: 0;\n        }\n        .unit-section {\n            margin-bottom: 30px;\n            padding-left: 20px;\n            border-left: 4px solid var(--primary-color);\n        }\n        .unit-section h2 {\n            margin: 0 0 10px 0;\n            color: var(--secondary-color);\n            font-size: 1.5rem;\n        }\n        .unit-section p {\n            margin: 0;\n        }\n        .service-badge {\n            display: inline-block;\n            background: #e2e8f0;\n            padding: 2px 10px;\n            border-radius: 4px;\n            font-size: 0.85rem;\n            font-weight: bold;\n            margin-top: 8px;\n        }\n        .game-box {\n            background-color: #fffbeb;\n            border: 2px dashed var(--accent-color);\n            padding: 20px;\n            border-radius: 8px;\n            margin-top: 40px;\n        }\n        .conclusion {\n            margin-top: 40px;\n            padding: 20px;\n            background-color: #f1f5f9;\n            border-radius: 8px;\n            font-style: italic;\n        }\n    </style>\n<div class=\"container\">\n<h1>Contenidos de la Unidad: Servicios en Red (2º SMR)</h1>\n<ul class=\"unit-list\">\n<li class=\"unit-section\">\n<h2>1. Introducción a los Servicios en Red</h2>\n<p>Visión general de la arquitectura cliente-servidor y el papel fundamental que juegan los servicios para la conectividad y gestión de redes modernas.</p>\n</li>\n<li class=\"unit-section\">\n<h2>2. Servicio DHCP</h2>\n<p>Estudio del funcionamiento del protocolo para la asignación dinámica de direcciones IP y configuración de red.</p>\n<span class=\"service-badge\">Herramienta: Canva</span></li>\n<li class=\"unit-section\">\n<h2>3. Servicio DNS</h2>\n<p>Reconocimiento del sistema de nombres de dominio y su importancia en la resolución de nombres en la red.</p>\n<span class=\"service-badge\">Herramientas: Genially / Googledocs</span></li>\n<li class=\"unit-section\">\n<h2>4. Servicio FTP</h2>\n<p>Introducción a la transferencia de archivos y la instalación de clientes típicos para la gestión de ficheros remotos.</p>\n<span class=\"service-badge\">Herramienta: Software Cliente FTP</span></li>\n<li class=\"unit-section\">\n<h2>5. Servicio de Correo</h2>\n<p>Análisis de los protocolos de envío y recepción, así como la instalación de servidores de correo específicos.</p>\n<span class=\"service-badge\">Herramienta: HmailServer</span></li>\n<li class=\"unit-section\">\n<h2>6. Servicio HTTP</h2>\n<p>Comprensión del funcionamiento de los servicios web, mensajes y códigos transmitidos por el protocolo.</p>\n<span class=\"service-badge\">Herramienta: Padlet / Canva</span></li>\n<li class=\"unit-section\">\n<h2>7. Acceso y Administración Remota</h2>\n<p>Métodos para la gestión de sistemas a distancia, garantizando el control del servidor desde clientes remotos.</p>\n<span class=\"service-badge\">Herramienta: Material de apoyo Padlet</span></li>\n</ul>\n<div class=\"game-box\">\n<h2>🎮 Juego de Conceptos: Simulación de Comportamiento</h2>\n<p>Actividad interactiva en parejas utilizando Genially y Googledocs para simular el comportamiento de los protocolos y la resolución de peticiones en red, permitiendo entender de forma práctica la interacción cliente-servidor.</p>\n</div>\n<div class=\"conclusion\">\n<h2>Conclusión</h2>\n<p>Esta unidad establece las bases teóricas y prácticas necesarias para que el alumnado identifique, instale y configure los servicios esenciales que permiten el funcionamiento de cualquier infraestructura de red profesional.</p>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199353620-umgh74gwu</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>1. Introducción a los servicios en red</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Introducción a los servicios en red</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199353620-umgh74gwu</odePageId>
+      <odeBlockId>block-1777199390930-ogemeqg1y</odeBlockId>
+      <blockName>Introducción a los servicios en red</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199353620-umgh74gwu</odePageId>
+          <odeBlockId>block-1777199390930-ogemeqg1y</odeBlockId>
+          <odeIdeviceId>idevice-1777199390928-37oglvba3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+        }
+        .content-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 25px;
+        }
+        .concept-box {
+            background-color: #e8f4f8;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+    </style>
+<div class="content-card">
+<h1>1. Introducción a los Servicios en Red</h1>
+<p>En el contexto de un sistema informático, un <strong>servicio en red</strong> es una aplicación que permite la comunicación y el intercambio de recursos entre diferentes equipos conectados a través de una infraestructura de red.</p>
+<div class="concept-box">
+<h2>El Modelo Cliente-Servidor</h2>
+<p>Es la arquitectura base sobre la que se asientan todos los servicios que estudiaremos. Se compone de dos roles principales:</p>
+<ul>
+<li><span class="highlight">Servidor:</span> Un equipo o software que espera peticiones y ofrece un recurso o servicio (como una web, una IP o un archivo).</li>
+<li><span class="highlight">Cliente:</span> El equipo que inicia la comunicación solicitando dicho recurso al servidor.</li>
+</ul>
+</div>
+<h2>Objetivos de la Unidad</h2>
+<p>A lo largo de este módulo de 2º de SMR, aprenderemos a identificar, instalar y configurar los servicios esenciales para que una red corporativa funcione correctamente:</p>
+<ul>
+<li><strong>Gestión de Direccionamiento:</strong> Automatización de la red mediante DHCP.</li>
+<li><strong>Resolución de Nombres:</strong> Localización de equipos mediante el sistema DNS.</li>
+<li><strong>Transferencia de Información:</strong> Servicios Web (HTTP/HTTPS) y transferencia de archivos (FTP).</li>
+<li><strong>Comunicación:</strong> Gestión de mensajería mediante servidores de correo electrónico.</li>
+<li><strong>Gestión Remota:</strong> Acceso y administración de sistemas a distancia.</li>
+</ul>
+<h2>Importancia de los Protocolos</h2>
+<p>Para que estos servicios funcionen, cliente y servidor deben hablar el mismo "idioma". Estos idiomas son los <strong>protocolos</strong> (como TCP o UDP), que definen las reglas de comunicación, los puertos utilizados y los códigos de respuesta ante cada petición.</p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199390928-37oglvba3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        body {\n            font-family: 'Segoe UI', sans-serif;\n            line-height: 1.6;\n            color: #333;\n            max-width: 800px;\n            margin: 0 auto;\n            padding: 20px;\n            background-color: #f4f7f6;\n        }\n        .content-card {\n            background: white;\n            padding: 30px;\n            border-radius: 8px;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n        }\n        h1 {\n            color: #2c3e50;\n            border-bottom: 2px solid #3498db;\n            padding-bottom: 10px;\n        }\n        h2 {\n            color: #2980b9;\n            margin-top: 25px;\n        }\n        .concept-box {\n            background-color: #e8f4f8;\n            border-left: 5px solid #3498db;\n            padding: 15px;\n            margin: 20px 0;\n        }\n        ul {\n            padding-left: 20px;\n        }\n        li {\n            margin-bottom: 10px;\n        }\n        .highlight {\n            font-weight: bold;\n            color: #2c3e50;\n        }\n    </style>\n<div class=\"content-card\">\n<h1>1. Introducción a los Servicios en Red</h1>\n<p>En el contexto de un sistema informático, un <strong>servicio en red</strong> es una aplicación que permite la comunicación y el intercambio de recursos entre diferentes equipos conectados a través de una infraestructura de red.</p>\n<div class=\"concept-box\">\n<h2>El Modelo Cliente-Servidor</h2>\n<p>Es la arquitectura base sobre la que se asientan todos los servicios que estudiaremos. Se compone de dos roles principales:</p>\n<ul>\n<li><span class=\"highlight\">Servidor:</span> Un equipo o software que espera peticiones y ofrece un recurso o servicio (como una web, una IP o un archivo).</li>\n<li><span class=\"highlight\">Cliente:</span> El equipo que inicia la comunicación solicitando dicho recurso al servidor.</li>\n</ul>\n</div>\n<h2>Objetivos de la Unidad</h2>\n<p>A lo largo de este módulo de 2º de SMR, aprenderemos a identificar, instalar y configurar los servicios esenciales para que una red corporativa funcione correctamente:</p>\n<ul>\n<li><strong>Gestión de Direccionamiento:</strong> Automatización de la red mediante DHCP.</li>\n<li><strong>Resolución de Nombres:</strong> Localización de equipos mediante el sistema DNS.</li>\n<li><strong>Transferencia de Información:</strong> Servicios Web (HTTP/HTTPS) y transferencia de archivos (FTP).</li>\n<li><strong>Comunicación:</strong> Gestión de mensajería mediante servidores de correo electrónico.</li>\n<li><strong>Gestión Remota:</strong> Acceso y administración de sistemas a distancia.</li>\n</ul>\n<h2>Importancia de los Protocolos</h2>\n<p>Para que estos servicios funcionen, cliente y servidor deben hablar el mismo \"idioma\". Estos idiomas son los <strong>protocolos</strong> (como TCP o UDP), que definen las reglas de comunicación, los puertos utilizados y los códigos de respuesta ante cada petición.</p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199496318-yjl3wz9jy</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>2. Servicio DHCP</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Servicio DHCP</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199496318-yjl3wz9jy</odePageId>
+      <odeBlockId>block-1777199581653-nxo08bhj9</odeBlockId>
+      <blockName>DHCP</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199496318-yjl3wz9jy</odePageId>
+          <odeBlockId>block-1777199581653-nxo08bhj9</odeBlockId>
+          <odeIdeviceId>idevice-1777199581652-tm58118dn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 6px solid #e67e22;
+        }
+        h1 {
+            color: #d35400;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-item {
+            background: #fff8f3;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #fbdcbd;
+        }
+        .info-item h3 {
+            margin-top: 0;
+            color: #e67e22;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+        .task-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f1f8ff;
+            border-radius: 8px;
+            border: 1px solid #cce5ff;
+        }
+        .badge {
+            background: #e67e22;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+    </style>
+<div class="section-card">
+<h1>2. Servicio DHCP <span style="margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;">(Dynamic Host Configuration Protocol)</span></h1>
+<p class="intro-text">El servicio DHCP es el encargado de <strong>automatizar la configuración de red</strong> de los equipos cliente. Su función principal es asignar direcciones IP y otros parámetros (máscara, puerta de enlace, DNS) de forma dinámica, evitando conflictos de red y centralizando la gestión administrativa.</p>
+<div class="info-grid">
+<div class="info-item">
+<h3>Conceptos Clave</h3>
+<ul>
+<li><strong>Ámbito:</strong> Rango de IPs disponibles para asignar.</li>
+<li><strong>Concesión (Lease):</strong> Tiempo que un cliente puede usar una IP.</li>
+<li><strong>Exclusiones:</strong> IPs dentro del rango que no se asignan automáticamente.</li>
+</ul>
+</div>
+<div class="info-item">
+<h3>El Proceso DORA</h3>
+<ol>
+<li><strong>D</strong>iscover (Cliente busca servidor)</li>
+<li><strong>O</strong>ffer (Servidor ofrece IP)</li>
+<li><strong>R</strong>equest (Cliente solicita la IP)</li>
+<li><strong>A</strong>cknowledgement (Confirmación)</li>
+</ol>
+</div>
+</div>
+<div class="task-box">
+<h3>Ficha de la Actividad</h3>
+<p><strong>Objetivo:</strong> Reconocer el funcionamiento del protocolo DHCP.</p>
+<ul>
+<li><span class="badge">Criterio</span> RA1 – CE a</li>
+<li><span class="badge">Agrupamiento</span> Clase completa – Individual</li>
+<li><span class="badge">Tiempo</span> 1 jornada</li>
+<li><span class="badge">Herramienta Sugerida</span> <strong>Canva</strong></li>
+</ul>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199581652-tm58118dn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            max-width: 850px;\n            margin: 0 auto;\n            padding: 20px;\n            background-color: #f9f9f9;\n        }\n        .section-card {\n            background: white;\n            padding: 30px;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.08);\n            border-top: 6px solid #e67e22;\n        }\n        h1 {\n            color: #d35400;\n            margin-top: 0;\n            display: flex;\n            align-items: center;\n        }\n        .intro-text {\n            font-size: 1.1rem;\n            color: #555;\n            margin-bottom: 25px;\n        }\n        .info-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 20px;\n            margin-top: 20px;\n        }\n        .info-item {\n            background: #fff8f3;\n            padding: 15px;\n            border-radius: 8px;\n            border: 1px solid #fbdcbd;\n        }\n        .info-item h3 {\n            margin-top: 0;\n            color: #e67e22;\n            font-size: 1rem;\n            text-transform: uppercase;\n        }\n        .task-box {\n            margin-top: 30px;\n            padding: 20px;\n            background-color: #f1f8ff;\n            border-radius: 8px;\n            border: 1px solid #cce5ff;\n        }\n        .badge {\n            background: #e67e22;\n            color: white;\n            padding: 3px 10px;\n            border-radius: 20px;\n            font-size: 0.8rem;\n            font-weight: bold;\n        }\n    </style>\n<div class=\"section-card\">\n<h1>2. Servicio DHCP <span style=\"margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;\">(Dynamic Host Configuration Protocol)</span></h1>\n<p class=\"intro-text\">El servicio DHCP es el encargado de <strong>automatizar la configuración de red</strong> de los equipos cliente. Su función principal es asignar direcciones IP y otros parámetros (máscara, puerta de enlace, DNS) de forma dinámica, evitando conflictos de red y centralizando la gestión administrativa.</p>\n<div class=\"info-grid\">\n<div class=\"info-item\">\n<h3>Conceptos Clave</h3>\n<ul>\n<li><strong>Ámbito:</strong> Rango de IPs disponibles para asignar.</li>\n<li><strong>Concesión (Lease):</strong> Tiempo que un cliente puede usar una IP.</li>\n<li><strong>Exclusiones:</strong> IPs dentro del rango que no se asignan automáticamente.</li>\n</ul>\n</div>\n<div class=\"info-item\">\n<h3>El Proceso DORA</h3>\n<ol>\n<li><strong>D</strong>iscover (Cliente busca servidor)</li>\n<li><strong>O</strong>ffer (Servidor ofrece IP)</li>\n<li><strong>R</strong>equest (Cliente solicita la IP)</li>\n<li><strong>A</strong>cknowledgement (Confirmación)</li>\n</ol>\n</div>\n</div>\n<div class=\"task-box\">\n<h3>Ficha de la Actividad</h3>\n<p><strong>Objetivo:</strong> Reconocer el funcionamiento del protocolo DHCP.</p>\n<ul>\n<li><span class=\"badge\">Criterio</span> RA1 – CE a</li>\n<li><span class=\"badge\">Agrupamiento</span> Clase completa – Individual</li>\n<li><span class=\"badge\">Tiempo</span> 1 jornada</li>\n<li><span class=\"badge\">Herramienta Sugerida</span> <strong>Canva</strong></li>\n</ul>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199506065-hxzpniwm2</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>3. Servicio DNS</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Servicio DNS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199506065-hxzpniwm2</odePageId>
+      <odeBlockId>block-1777199645520-0m25fdclr</odeBlockId>
+      <blockName>DNS</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199506065-hxzpniwm2</odePageId>
+          <odeBlockId>block-1777199645520-0m25fdclr</odeBlockId>
+          <odeIdeviceId>idevice-1777199645518-gpcambmjt</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 6px solid #3498db;
+        }
+        h1 {
+            color: #2980b9;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-item {
+            background: #f0f7fc;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #d6eaf8;
+        }
+        .info-item h3 {
+            margin-top: 0;
+            color: #2980b9;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+        .task-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fdfefe;
+            border-radius: 8px;
+            border: 1px solid #d6eaf8;
+        }
+        .badge {
+            background: #3498db;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        strong {
+            color: #2c3e50;
+        }
+    </style>
+<div class="section-card">
+<h1>3. Servicio DNS <span style="margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;">(Domain Name System)</span></h1>
+<p class="intro-text">El **Sistema de Nombres de Dominio (DNS)** es una base de datos distribuida y jerárquica que permite la traducción de nombres de dominio legibles para los humanos (como <code>www.google.com</code>) en direcciones IP numéricas necesarias para la comunicación entre máquinas.</p>
+<div class="info-grid">
+<div class="info-item">
+<h3>Conceptos Clave</h3>
+<ul>
+<li><strong>Nombre de Dominio:</strong> Identificador alfanumérico único de un recurso en la red.</li>
+<li><strong>Resolución Directa:</strong> Obtener la IP a partir de un nombre.</li>
+<li><strong>Resolución Inversa:</strong> Obtener el nombre a partir de una dirección IP.</li>
+</ul>
+</div>
+<div class="info-item">
+<h3>Estructura Jerárquica</h3>
+<ul>
+<li><strong>Raíz (.):</strong> El nivel superior de la jerarquía.</li>
+<li><strong>TLD (Top Level Domain):</strong> Dominios de primer nivel como .com, .es o .org.</li>
+<li><strong>FQDN:</strong> Nombre de dominio totalmente calificado que indica la posición exacta en el árbol.</li>
+</ul>
+</div>
+</div>
+<div class="task-box">
+<h3>Ficha de la Actividad</h3>
+<p><strong>Objetivo:</strong> Reconocer el funcionamiento del protocolo DNS.</p>
+<ul>
+<li><span class="badge">Criterio</span> RA2 – CE a</li>
+<li><span class="badge">Agrupamiento</span> Parejas</li>
+<li><span class="badge">Tiempo</span> 2 jornadas</li>
+<li><span class="badge">Herramienta Sugerida</span> <strong>Genially y Googledocs</strong> para simulación de comportamiento</li>
+</ul>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199645518-gpcambmjt","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            max-width: 850px;\n            margin: 0 auto;\n            padding: 20px;\n            background-color: #f9f9f9;\n        }\n        .section-card {\n            background: white;\n            padding: 30px;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.08);\n            border-top: 6px solid #3498db;\n        }\n        h1 {\n            color: #2980b9;\n            margin-top: 0;\n            display: flex;\n            align-items: center;\n        }\n        .intro-text {\n            font-size: 1.1rem;\n            color: #555;\n            margin-bottom: 25px;\n        }\n        .info-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 20px;\n            margin-top: 20px;\n        }\n        .info-item {\n            background: #f0f7fc;\n            padding: 15px;\n            border-radius: 8px;\n            border: 1px solid #d6eaf8;\n        }\n        .info-item h3 {\n            margin-top: 0;\n            color: #2980b9;\n            font-size: 1rem;\n            text-transform: uppercase;\n        }\n        .task-box {\n            margin-top: 30px;\n            padding: 20px;\n            background-color: #fdfefe;\n            border-radius: 8px;\n            border: 1px solid #d6eaf8;\n        }\n        .badge {\n            background: #3498db;\n            color: white;\n            padding: 3px 10px;\n            border-radius: 20px;\n            font-size: 0.8rem;\n            font-weight: bold;\n        }\n        strong {\n            color: #2c3e50;\n        }\n    </style>\n<div class=\"section-card\">\n<h1>3. Servicio DNS <span style=\"margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;\">(Domain Name System)</span></h1>\n<p class=\"intro-text\">El **Sistema de Nombres de Dominio (DNS)** es una base de datos distribuida y jerárquica que permite la traducción de nombres de dominio legibles para los humanos (como <code>www.google.com</code>) en direcciones IP numéricas necesarias para la comunicación entre máquinas.</p>\n<div class=\"info-grid\">\n<div class=\"info-item\">\n<h3>Conceptos Clave</h3>\n<ul>\n<li><strong>Nombre de Dominio:</strong> Identificador alfanumérico único de un recurso en la red.</li>\n<li><strong>Resolución Directa:</strong> Obtener la IP a partir de un nombre.</li>\n<li><strong>Resolución Inversa:</strong> Obtener el nombre a partir de una dirección IP.</li>\n</ul>\n</div>\n<div class=\"info-item\">\n<h3>Estructura Jerárquica</h3>\n<ul>\n<li><strong>Raíz (.):</strong> El nivel superior de la jerarquía.</li>\n<li><strong>TLD (Top Level Domain):</strong> Dominios de primer nivel como .com, .es o .org.</li>\n<li><strong>FQDN:</strong> Nombre de dominio totalmente calificado que indica la posición exacta en el árbol.</li>\n</ul>\n</div>\n</div>\n<div class=\"task-box\">\n<h3>Ficha de la Actividad</h3>\n<p><strong>Objetivo:</strong> Reconocer el funcionamiento del protocolo DNS.</p>\n<ul>\n<li><span class=\"badge\">Criterio</span> RA2 – CE a</li>\n<li><span class=\"badge\">Agrupamiento</span> Parejas</li>\n<li><span class=\"badge\">Tiempo</span> 2 jornadas</li>\n<li><span class=\"badge\">Herramienta Sugerida</span> <strong>Genially y Googledocs</strong> para simulación de comportamiento</li>\n</ul>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199520099-4ea8iyvoj</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>4. Servicio FTP</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Servicio FTP</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199520099-4ea8iyvoj</odePageId>
+      <odeBlockId>block-1777199703917-ag4lyfosf</odeBlockId>
+      <blockName>FTP</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199520099-4ea8iyvoj</odePageId>
+          <odeBlockId>block-1777199703917-ag4lyfosf</odeBlockId>
+          <odeIdeviceId>idevice-1777199703915-ycoukorwj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 6px solid #27ae60;
+        }
+        h1 {
+            color: #1e8449;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-item {
+            background: #eafaf1;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #d5f5e3;
+        }
+        .info-item h3 {
+            margin-top: 0;
+            color: #1e8449;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+        .task-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f4fdf4;
+            border-radius: 8px;
+            border: 1px solid #d5f5e3;
+        }
+        .badge {
+            background: #27ae60;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 2px 4px;
+            border-radius: 4px;
+            color: #c0392b;
+        }
+    </style>
+<div class="section-card">
+<h1>4. Servicio FTP <span style="margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;">(File Transfer Protocol)</span></h1>
+<p class="intro-text">El **Protocolo de Transferencia de Archivos (FTP)** es un servicio fundamental para el intercambio de ficheros entre un cliente y un servidor a través de una red TCP. Permite la manipulación de archivos remotos como si estuvieran en el equipo local.</p>
+<div class="info-grid">
+<div class="info-item">
+<h3>Puertos y Control</h3>
+<ul>
+<li><strong>Puerto 21:</strong> Canal de control (envío de comandos).</li>
+<li><strong>Puerto 20:</strong> Canal de datos (transferencia de archivos).</li>
+<li><strong>Autenticación:</strong> Permite acceso mediante usuario/contraseña o acceso <em>Anonymous</em>.</li>
+</ul>
+</div>
+<div class="info-item">
+<h3>Modos de Conexión</h3>
+<ul>
+<li><strong>Modo Activo:</strong> El servidor inicia la conexión de datos hacia el cliente.</li>
+<li><strong>Modo Pasivo:</strong> El cliente inicia ambas conexiones (ideal para evitar bloqueos por cortafuegos).</li>
+</ul>
+</div>
+</div>
+<div class="task-box">
+<h3>Ficha de la Actividad</h3>
+<p><strong>Objetivo:</strong> Reconocimiento del servicio FTP e instalación de cliente típico.</p>
+<ul>
+<li><span class="badge">Criterios</span> RA2 – CE a, CE g</li>
+<li><span class="badge">Agrupamiento</span> Clase completa – Individual</li>
+<li><span class="badge">Tiempo</span> 2 jornadas</li>
+<li><span class="badge">Herramientas</span> <strong>Canva</strong>, contenido en <strong>Padlet</strong> y software cliente FTP</li>
+</ul>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199703915-ycoukorwj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            max-width: 850px;\n            margin: 0 auto;\n            padding: 20px;\n            background-color: #f9f9f9;\n        }\n        .section-card {\n            background: white;\n            padding: 30px;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.08);\n            border-top: 6px solid #27ae60;\n        }\n        h1 {\n            color: #1e8449;\n            margin-top: 0;\n            display: flex;\n            align-items: center;\n        }\n        .intro-text {\n            font-size: 1.1rem;\n            color: #555;\n            margin-bottom: 25px;\n        }\n        .info-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 20px;\n            margin-top: 20px;\n        }\n        .info-item {\n            background: #eafaf1;\n            padding: 15px;\n            border-radius: 8px;\n            border: 1px solid #d5f5e3;\n        }\n        .info-item h3 {\n            margin-top: 0;\n            color: #1e8449;\n            font-size: 1rem;\n            text-transform: uppercase;\n        }\n        .task-box {\n            margin-top: 30px;\n            padding: 20px;\n            background-color: #f4fdf4;\n            border-radius: 8px;\n            border: 1px solid #d5f5e3;\n        }\n        .badge {\n            background: #27ae60;\n            color: white;\n            padding: 3px 10px;\n            border-radius: 20px;\n            font-size: 0.8rem;\n            font-weight: bold;\n        }\n        code {\n            background: #f0f0f0;\n            padding: 2px 4px;\n            border-radius: 4px;\n            color: #c0392b;\n        }\n    </style>\n<div class=\"section-card\">\n<h1>4. Servicio FTP <span style=\"margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;\">(File Transfer Protocol)</span></h1>\n<p class=\"intro-text\">El **Protocolo de Transferencia de Archivos (FTP)** es un servicio fundamental para el intercambio de ficheros entre un cliente y un servidor a través de una red TCP. Permite la manipulación de archivos remotos como si estuvieran en el equipo local.</p>\n<div class=\"info-grid\">\n<div class=\"info-item\">\n<h3>Puertos y Control</h3>\n<ul>\n<li><strong>Puerto 21:</strong> Canal de control (envío de comandos).</li>\n<li><strong>Puerto 20:</strong> Canal de datos (transferencia de archivos).</li>\n<li><strong>Autenticación:</strong> Permite acceso mediante usuario/contraseña o acceso <em>Anonymous</em>.</li>\n</ul>\n</div>\n<div class=\"info-item\">\n<h3>Modos de Conexión</h3>\n<ul>\n<li><strong>Modo Activo:</strong> El servidor inicia la conexión de datos hacia el cliente.</li>\n<li><strong>Modo Pasivo:</strong> El cliente inicia ambas conexiones (ideal para evitar bloqueos por cortafuegos).</li>\n</ul>\n</div>\n</div>\n<div class=\"task-box\">\n<h3>Ficha de la Actividad</h3>\n<p><strong>Objetivo:</strong> Reconocimiento del servicio FTP e instalación de cliente típico.</p>\n<ul>\n<li><span class=\"badge\">Criterios</span> RA2 – CE a, CE g</li>\n<li><span class=\"badge\">Agrupamiento</span> Clase completa – Individual</li>\n<li><span class=\"badge\">Tiempo</span> 2 jornadas</li>\n<li><span class=\"badge\">Herramientas</span> <strong>Canva</strong>, contenido en <strong>Padlet</strong> y software cliente FTP</li>\n</ul>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199528898-7osu2x4xe</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>5. Servicio de correo</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Servicio de correo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199528898-7osu2x4xe</odePageId>
+      <odeBlockId>block-1777199760465-l9ye430ub</odeBlockId>
+      <blockName>Servicio de correo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199528898-7osu2x4xe</odePageId>
+          <odeBlockId>block-1777199760465-l9ye430ub</odeBlockId>
+          <odeIdeviceId>idevice-1777199760464-ugdsmovv6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 6px solid #8e44ad; /* Color púrpura para diferenciarlo */
+        }
+        h1 {
+            color: #732d91;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-item {
+            background: #f5eef8;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #d7bde2;
+        }
+        .info-item h3 {
+            margin-top: 0;
+            color: #732d91;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+        .task-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fcf9fd;
+            border-radius: 8px;
+            border: 1px solid #d7bde2;
+        }
+        .task-row {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #d7bde2;
+        }
+        .task-row:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .badge {
+            background: #8e44ad;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+    </style>
+<div class="section-card">
+<h1>5. Servicio de Correo Electrónico</h1>
+<p class="intro-text">El servicio de correo electrónico permite el intercambio de mensajes digitales entre usuarios a través de una red. A diferencia de otros servicios, requiere un conjunto de protocolos diferentes para el envío y para la recepción de la información, apoyándose en la infraestructura de DNS para enrutar los mensajes correctamente.</p>
+<div class="info-grid">
+<div class="info-item">
+<h3>Protocolos Implicados</h3>
+<ul>
+<li><strong>SMTP (Puerto 25/587):</strong> Protocolo Simple de Transferencia de Correo. Se utiliza exclusivamente para el <em>envío</em> y enrutamiento de correos.</li>
+<li><strong>POP3 (Puerto 110):</strong> Descarga los correos al equipo local y suele borrarlos del servidor.</li>
+<li><strong>IMAP (Puerto 143):</strong> Sincroniza los correos, manteniéndolos en el servidor para acceder desde múltiples dispositivos.</li>
+</ul>
+</div>
+<div class="info-item">
+<h3>Agentes del Servicio</h3>
+<ul>
+<li><strong>MUA (Mail User Agent):</strong> El cliente de correo del usuario (ej. Outlook, Thunderbird).</li>
+<li><strong>MTA (Mail Transfer Agent):</strong> El servidor que enruta el correo (ej. Postfix, Exchange).</li>
+<li><strong>MDA (Mail Delivery Agent):</strong> Entrega el correo en el buzón local del destinatario.</li>
+</ul>
+</div>
+</div>
+<div class="task-box">
+<h3>Fichas de las Actividades</h3>
+<div class="task-row">
+<p><strong>Actividad 1:</strong> Reconoce el funcionamiento de los servicios de correo.</p>
+<ul>
+<li><span class="badge">Criterio</span> RA3 – CE a</li>
+<li><span class="badge">Agrupamiento</span> Clase completa – Individual</li>
+<li><span class="badge">Tiempo</span> 1 jornada</li>
+<li><span class="badge">Herramientas</span> <strong>Canva</strong> a partir del material en Padlet.</li>
+</ul>
+</div>
+<div class="task-row">
+<p><strong>Actividad 2:</strong> Instala un servicio de correo electrónico.</p>
+<ul>
+<li><span class="badge">Criterio</span> RA3 – CE b</li>
+<li><span class="badge">Agrupamiento</span> Clase completa – Individual</li>
+<li><span class="badge">Tiempo</span> 1 jornada</li>
+<li><span class="badge">Herramientas</span> Material de <strong>Padlet</strong> y el propio software <strong>hMailServer</strong>.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199760464-ugdsmovv6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            max-width: 850px;\n            margin: 0 auto;\n            padding: 20px;\n            background-color: #f9f9f9;\n        }\n        .section-card {\n            background: white;\n            padding: 30px;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.08);\n            border-top: 6px solid #8e44ad; /* Color púrpura para diferenciarlo */\n        }\n        h1 {\n            color: #732d91;\n            margin-top: 0;\n            display: flex;\n            align-items: center;\n        }\n        .intro-text {\n            font-size: 1.1rem;\n            color: #555;\n            margin-bottom: 25px;\n        }\n        .info-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 20px;\n            margin-top: 20px;\n        }\n        .info-item {\n            background: #f5eef8;\n            padding: 15px;\n            border-radius: 8px;\n            border: 1px solid #d7bde2;\n        }\n        .info-item h3 {\n            margin-top: 0;\n            color: #732d91;\n            font-size: 1rem;\n            text-transform: uppercase;\n        }\n        .task-box {\n            margin-top: 30px;\n            padding: 20px;\n            background-color: #fcf9fd;\n            border-radius: 8px;\n            border: 1px solid #d7bde2;\n        }\n        .task-row {\n            margin-bottom: 15px;\n            padding-bottom: 15px;\n            border-bottom: 1px dashed #d7bde2;\n        }\n        .task-row:last-child {\n            margin-bottom: 0;\n            padding-bottom: 0;\n            border-bottom: none;\n        }\n        .badge {\n            background: #8e44ad;\n            color: white;\n            padding: 3px 10px;\n            border-radius: 20px;\n            font-size: 0.8rem;\n            font-weight: bold;\n            display: inline-block;\n            margin-bottom: 5px;\n        }\n    </style>\n<div class=\"section-card\">\n<h1>5. Servicio de Correo Electrónico</h1>\n<p class=\"intro-text\">El servicio de correo electrónico permite el intercambio de mensajes digitales entre usuarios a través de una red. A diferencia de otros servicios, requiere un conjunto de protocolos diferentes para el envío y para la recepción de la información, apoyándose en la infraestructura de DNS para enrutar los mensajes correctamente.</p>\n<div class=\"info-grid\">\n<div class=\"info-item\">\n<h3>Protocolos Implicados</h3>\n<ul>\n<li><strong>SMTP (Puerto 25/587):</strong> Protocolo Simple de Transferencia de Correo. Se utiliza exclusivamente para el <em>envío</em> y enrutamiento de correos.</li>\n<li><strong>POP3 (Puerto 110):</strong> Descarga los correos al equipo local y suele borrarlos del servidor.</li>\n<li><strong>IMAP (Puerto 143):</strong> Sincroniza los correos, manteniéndolos en el servidor para acceder desde múltiples dispositivos.</li>\n</ul>\n</div>\n<div class=\"info-item\">\n<h3>Agentes del Servicio</h3>\n<ul>\n<li><strong>MUA (Mail User Agent):</strong> El cliente de correo del usuario (ej. Outlook, Thunderbird).</li>\n<li><strong>MTA (Mail Transfer Agent):</strong> El servidor que enruta el correo (ej. Postfix, Exchange).</li>\n<li><strong>MDA (Mail Delivery Agent):</strong> Entrega el correo en el buzón local del destinatario.</li>\n</ul>\n</div>\n</div>\n<div class=\"task-box\">\n<h3>Fichas de las Actividades</h3>\n<div class=\"task-row\">\n<p><strong>Actividad 1:</strong> Reconoce el funcionamiento de los servicios de correo.</p>\n<ul>\n<li><span class=\"badge\">Criterio</span> RA3 – CE a</li>\n<li><span class=\"badge\">Agrupamiento</span> Clase completa – Individual</li>\n<li><span class=\"badge\">Tiempo</span> 1 jornada</li>\n<li><span class=\"badge\">Herramientas</span> <strong>Canva</strong> a partir del material en Padlet.</li>\n</ul>\n</div>\n<div class=\"task-row\">\n<p><strong>Actividad 2:</strong> Instala un servicio de correo electrónico.</p>\n<ul>\n<li><span class=\"badge\">Criterio</span> RA3 – CE b</li>\n<li><span class=\"badge\">Agrupamiento</span> Clase completa – Individual</li>\n<li><span class=\"badge\">Tiempo</span> 1 jornada</li>\n<li><span class=\"badge\">Herramientas</span> Material de <strong>Padlet</strong> y el propio software <strong>hMailServer</strong>.</li>\n</ul>\n</div>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199544136-yzta0drph</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>6. Servicio HTTP</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Servicio HTTP</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199544136-yzta0drph</odePageId>
+      <odeBlockId>block-1777199815314-vd0n0ehhq</odeBlockId>
+      <blockName>HTTP</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199544136-yzta0drph</odePageId>
+          <odeBlockId>block-1777199815314-vd0n0ehhq</odeBlockId>
+          <odeIdeviceId>idevice-1777199815313-zdyi8k9wb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 6px solid #e74c3c; /* Color rojo para identificar el servicio Web */
+        }
+        h1 {
+            color: #c0392b;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-item {
+            background: #fdf2f2;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #fadbd8;
+        }
+        .info-item h3 {
+            margin-top: 0;
+            color: #c0392b;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+        .task-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fef9f9;
+            border-radius: 8px;
+            border: 1px solid #fadbd8;
+        }
+        .task-row {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #fadbd8;
+        }
+        .task-row:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .badge {
+            background: #e74c3c;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+        code {
+            background: #eee;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: Consolas, monospace;
+        }
+    </style>
+<div class="section-card">
+<h1>6. Servicio HTTP <span style="margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;">(Hypertext Transfer Protocol)</span></h1>
+<p class="intro-text">El protocolo **HTTP** es la base de cualquier intercambio de datos en la Web. Sigue un modelo de solicitud/respuesta entre un cliente (navegador) y un servidor web, permitiendo la transferencia de documentos HTML, imágenes y otros recursos multimedia.</p>
+<div class="info-grid">
+<div class="info-item">
+<h3>Métodos y Estados</h3>
+<ul>
+<li><strong>GET/POST:</strong> Métodos principales para solicitar datos o enviar información al servidor.</li>
+<li><strong>Códigos de Estado:</strong> Respuestas numéricas del servidor (ej. <code>200 OK</code>, <code>404 Not Found</code>, <code>500 Error</code>).</li>
+</ul>
+</div>
+<div class="info-item">
+<h3>Seguridad y Puertos</h3>
+<ul>
+<li><strong>Puerto 80:</strong> Utilizado por el protocolo HTTP estándar (sin cifrar).</li>
+<li><strong>Puerto 443 (HTTPS):</strong> Versión segura que utiliza certificados SSL/TLS para cifrar la comunicación.</li>
+</ul>
+</div>
+</div>
+<div class="task-box">
+<h3>Fichas de las Actividades</h3>
+<div class="task-row">
+<p><strong>Actividad 1:</strong> Reconoce el funcionamiento de los servicios HTTP.</p>
+<ul>
+<li><span class="badge">Criterio</span> RA 5 – CE a</li>
+<li><span class="badge">Agrupamiento</span> Clase completa – Individual</li>
+<li><span class="badge">Tiempo</span> 1 jornada</li>
+<li><span class="badge">Herramientas</span> Presentación <strong>Canva</strong> a partir del contenido de Padlet.</li>
+</ul>
+</div>
+<div class="task-row">
+<p><strong>Actividad 2:</strong> Reconoce los mensajes y los códigos transmitidos por el protocolo.</p>
+<ul>
+<li><span class="badge">Criterio</span> RA 5 – CE a</li>
+<li><span class="badge">Agrupamiento</span> Parejas</li>
+<li><span class="badge">Tiempo</span> 1 jornada</li>
+<li><span class="badge">Herramientas</span> Documento <strong>Googledocs</strong> y experimentación práctica mediante enlaces técnicos de Padlet.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199815313-zdyi8k9wb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            max-width: 850px;\n            margin: 0 auto;\n            padding: 20px;\n            background-color: #f9f9f9;\n        }\n        .section-card {\n            background: white;\n            padding: 30px;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.08);\n            border-top: 6px solid #e74c3c; /* Color rojo para identificar el servicio Web */\n        }\n        h1 {\n            color: #c0392b;\n            margin-top: 0;\n            display: flex;\n            align-items: center;\n        }\n        .intro-text {\n            font-size: 1.1rem;\n            color: #555;\n            margin-bottom: 25px;\n        }\n        .info-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 20px;\n            margin-top: 20px;\n        }\n        .info-item {\n            background: #fdf2f2;\n            padding: 15px;\n            border-radius: 8px;\n            border: 1px solid #fadbd8;\n        }\n        .info-item h3 {\n            margin-top: 0;\n            color: #c0392b;\n            font-size: 1rem;\n            text-transform: uppercase;\n        }\n        .task-box {\n            margin-top: 30px;\n            padding: 20px;\n            background-color: #fef9f9;\n            border-radius: 8px;\n            border: 1px solid #fadbd8;\n        }\n        .task-row {\n            margin-bottom: 15px;\n            padding-bottom: 15px;\n            border-bottom: 1px dashed #fadbd8;\n        }\n        .task-row:last-child {\n            margin-bottom: 0;\n            padding-bottom: 0;\n            border-bottom: none;\n        }\n        .badge {\n            background: #e74c3c;\n            color: white;\n            padding: 3px 10px;\n            border-radius: 20px;\n            font-size: 0.8rem;\n            font-weight: bold;\n            display: inline-block;\n            margin-bottom: 5px;\n        }\n        code {\n            background: #eee;\n            padding: 2px 5px;\n            border-radius: 3px;\n            font-family: Consolas, monospace;\n        }\n    </style>\n<div class=\"section-card\">\n<h1>6. Servicio HTTP <span style=\"margin-left: 15px; font-size: 1rem; font-weight: normal; color: #7f8c8d;\">(Hypertext Transfer Protocol)</span></h1>\n<p class=\"intro-text\">El protocolo **HTTP** es la base de cualquier intercambio de datos en la Web. Sigue un modelo de solicitud/respuesta entre un cliente (navegador) y un servidor web, permitiendo la transferencia de documentos HTML, imágenes y otros recursos multimedia.</p>\n<div class=\"info-grid\">\n<div class=\"info-item\">\n<h3>Métodos y Estados</h3>\n<ul>\n<li><strong>GET/POST:</strong> Métodos principales para solicitar datos o enviar información al servidor.</li>\n<li><strong>Códigos de Estado:</strong> Respuestas numéricas del servidor (ej. <code>200 OK</code>, <code>404 Not Found</code>, <code>500 Error</code>).</li>\n</ul>\n</div>\n<div class=\"info-item\">\n<h3>Seguridad y Puertos</h3>\n<ul>\n<li><strong>Puerto 80:</strong> Utilizado por el protocolo HTTP estándar (sin cifrar).</li>\n<li><strong>Puerto 443 (HTTPS):</strong> Versión segura que utiliza certificados SSL/TLS para cifrar la comunicación.</li>\n</ul>\n</div>\n</div>\n<div class=\"task-box\">\n<h3>Fichas de las Actividades</h3>\n<div class=\"task-row\">\n<p><strong>Actividad 1:</strong> Reconoce el funcionamiento de los servicios HTTP.</p>\n<ul>\n<li><span class=\"badge\">Criterio</span> RA 5 – CE a</li>\n<li><span class=\"badge\">Agrupamiento</span> Clase completa – Individual</li>\n<li><span class=\"badge\">Tiempo</span> 1 jornada</li>\n<li><span class=\"badge\">Herramientas</span> Presentación <strong>Canva</strong> a partir del contenido de Padlet.</li>\n</ul>\n</div>\n<div class=\"task-row\">\n<p><strong>Actividad 2:</strong> Reconoce los mensajes y los códigos transmitidos por el protocolo.</p>\n<ul>\n<li><span class=\"badge\">Criterio</span> RA 5 – CE a</li>\n<li><span class=\"badge\">Agrupamiento</span> Parejas</li>\n<li><span class=\"badge\">Tiempo</span> 1 jornada</li>\n<li><span class=\"badge\">Herramientas</span> Documento <strong>Googledocs</strong> y experimentación práctica mediante enlaces técnicos de Padlet.</li>\n</ul>\n</div>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777199558848-nbl0nxt4d</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>7. Acceso y administración remota</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. Acceso y administración remota</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777199558848-nbl0nxt4d</odePageId>
+      <odeBlockId>block-1777199875786-wfa39jl5l</odeBlockId>
+      <blockName>Acceso y administración remota</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777199558848-nbl0nxt4d</odePageId>
+          <odeBlockId>block-1777199875786-wfa39jl5l</odeBlockId>
+          <odeIdeviceId>idevice-1777199875785-j2yljkcwa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br /></p>
+<style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .section-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 6px solid #34495e; /* Color pizarra para administración */
+        }
+        h1 {
+            color: #2c3e50;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+        }
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .info-item {
+            background: #f4f6f7;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #d5dbdb;
+        }
+        .info-item h3 {
+            margin-top: 0;
+            color: #2c3e50;
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+        .task-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fdfefe;
+            border-radius: 8px;
+            border: 1px solid #d5dbdb;
+        }
+        .badge {
+            background: #34495e;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+        code {
+            background: #eaeded;
+            padding: 2px 4px;
+            border-radius: 4px;
+            color: #2c3e50;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+<div class="section-card">
+<h1>7. Acceso y Administración Remota</h1>
+<p class="intro-text">Los servicios de acceso remoto permiten a los administradores de sistemas interactuar con un servidor o equipo de red desde una ubicación distinta. Es una pieza clave en el módulo de 2º SMR, ya que permite gestionar infraestructuras sin necesidad de presencia física ante el hardware.</p>
+<div class="info-grid">
+<div class="info-item">
+<h3>Terminal y Consola (CLI)</h3>
+<ul>
+<li><strong>SSH (Puerto 22):</strong> El estándar actual. Ofrece un canal seguro y cifrado para la administración por línea de comandos.</li>
+<li><strong>Telnet (Puerto 23):</strong> Protocolo antiguo no cifrado; actualmente desaconsejado por motivos de seguridad.</li>
+</ul>
+</div>
+<div class="info-item">
+<h3>Entorno Gráfico (GUI)</h3>
+<ul>
+<li><strong>RDP (Puerto 3389):</strong> Protocolo de Escritorio Remoto, nativo de sistemas Windows.</li>
+<li><strong>VNC:</strong> Protocolo multiplataforma para compartir el escritorio gráfico de forma remota.</li>
+</ul>
+</div>
+</div>
+<div class="task-box">
+<h3>Ficha de la Actividad</h3>
+<p><strong>Objetivo:</strong> Reconocer los métodos de acceso y administración remota de sistemas.</p>
+<ul>
+<li><span class="badge">Criterio</span> RA 6 – CE a</li>
+<li><span class="badge">Agrupamiento</span> Clase completa – Individual</li>
+<li><span class="badge">Tiempo</span> 1 jornada</li>
+<li><span class="badge">Herramientas</span> Material de consulta en <strong>Padlet</strong> y utilidades de acceso remoto.</li>
+</ul>
+</div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777199875785-j2yljkcwa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br /></p>\n<style>\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            max-width: 850px;\n            margin: 0 auto;\n            padding: 20px;\n            background-color: #f9f9f9;\n        }\n        .section-card {\n            background: white;\n            padding: 30px;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(0,0,0,0.08);\n            border-top: 6px solid #34495e; /* Color pizarra para administración */\n        }\n        h1 {\n            color: #2c3e50;\n            margin-top: 0;\n            display: flex;\n            align-items: center;\n        }\n        .intro-text {\n            font-size: 1.1rem;\n            color: #555;\n            margin-bottom: 25px;\n        }\n        .info-grid {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 20px;\n            margin-top: 20px;\n        }\n        .info-item {\n            background: #f4f6f7;\n            padding: 15px;\n            border-radius: 8px;\n            border: 1px solid #d5dbdb;\n        }\n        .info-item h3 {\n            margin-top: 0;\n            color: #2c3e50;\n            font-size: 1rem;\n            text-transform: uppercase;\n        }\n        .task-box {\n            margin-top: 30px;\n            padding: 20px;\n            background-color: #fdfefe;\n            border-radius: 8px;\n            border: 1px solid #d5dbdb;\n        }\n        .badge {\n            background: #34495e;\n            color: white;\n            padding: 3px 10px;\n            border-radius: 20px;\n            font-size: 0.8rem;\n            font-weight: bold;\n            display: inline-block;\n            margin-bottom: 5px;\n        }\n        code {\n            background: #eaeded;\n            padding: 2px 4px;\n            border-radius: 4px;\n            color: #2c3e50;\n            font-family: 'Courier New', Courier, monospace;\n        }\n    </style>\n<div class=\"section-card\">\n<h1>7. Acceso y Administración Remota</h1>\n<p class=\"intro-text\">Los servicios de acceso remoto permiten a los administradores de sistemas interactuar con un servidor o equipo de red desde una ubicación distinta. Es una pieza clave en el módulo de 2º SMR, ya que permite gestionar infraestructuras sin necesidad de presencia física ante el hardware.</p>\n<div class=\"info-grid\">\n<div class=\"info-item\">\n<h3>Terminal y Consola (CLI)</h3>\n<ul>\n<li><strong>SSH (Puerto 22):</strong> El estándar actual. Ofrece un canal seguro y cifrado para la administración por línea de comandos.</li>\n<li><strong>Telnet (Puerto 23):</strong> Protocolo antiguo no cifrado; actualmente desaconsejado por motivos de seguridad.</li>\n</ul>\n</div>\n<div class=\"info-item\">\n<h3>Entorno Gráfico (GUI)</h3>\n<ul>\n<li><strong>RDP (Puerto 3389):</strong> Protocolo de Escritorio Remoto, nativo de sistemas Windows.</li>\n<li><strong>VNC:</strong> Protocolo multiplataforma para compartir el escritorio gráfico de forma remota.</li>\n</ul>\n</div>\n</div>\n<div class=\"task-box\">\n<h3>Ficha de la Actividad</h3>\n<p><strong>Objetivo:</strong> Reconocer los métodos de acceso y administración remota de sistemas.</p>\n<ul>\n<li><span class=\"badge\">Criterio</span> RA 6 – CE a</li>\n<li><span class=\"badge\">Agrupamiento</span> Clase completa – Individual</li>\n<li><span class=\"badge\">Tiempo</span> 1 jornada</li>\n<li><span class=\"badge\">Herramientas</span> Material de consulta en <strong>Padlet</strong> y utilidades de acceso remoto.</li>\n</ul>\n</div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777200053110-hhb5c57rb</odePageId>
+  <odeParentPageId>page-1777199167257-vz3ir0nd6</odeParentPageId>
+  <pageName>Juego de simulación - Servicios en red</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Juego de simulación - Servicios en red</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777200053110-hhb5c57rb</odePageId>
+      <odeBlockId>block-1777200265539-03y04d458</odeBlockId>
+      <blockName>Crucigrama</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777200053110-hhb5c57rb</odePageId>
+          <odeBlockId>block-1777200265539-03y04d458</odeBlockId>
+          <odeIdeviceId>idevice-1777200265538-l5zaur5lp</odeIdeviceId>
+          <odeIdeviceTypeName>crossword</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="crucigrama-IDevice">
+       <div class="game-evaluation-ids js-hidden" data-id="idevice-1777200265538-l5zaur5lp" data-evaluationb="false" data-evaluationid="ea501882-f88b-4805-b67d-34b962b4628e"></div>
+            <div class="crucigrama-version js-hidden">1</div>
+            <div class="crucigrama-feedback-game"></div>
+            <div class="crucigrama-instructions gameQP-instructions"><p>Completa el siguiente crucigrama.</p></div>
+            <div class="crucigrama-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%E0%E7%F1%FB%F5%E0%F3%FF%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%D1%FD%FF%E2%FE%F7%E6%F3%B2%F7%FE%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%F1%E0%E7%F1%FB%F5%E0%F3%FF%F3%BC%AE%BD%E2%AC%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E5%FD%E0%F6%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E5%FD%E0%F6%B0%A8%B0%D1%DE%DB%D7%DC%C6%D7%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D7%E3%E7%FB%E2%FD%B2%FD%B2%E2%E0%FD%F5%E0%F3%FF%F3%B2%E3%E7%F7%B2%FB%FC%FB%F1%FB%F3%B2%FE%F3%B2%F1%FD%FF%E7%FC%FB%F1%F3%F1%FBa%FC%B2%E1%FD%FE%FB%F1%FB%E6%F3%FC%F6%FD%B2%E7%FC%B2%E0%F7%F1%E7%E0%E1%FD%B2%F7%FC%B2%FE%F3%B2%E0%F7%F6%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C1%D7%C0%C4%DB%D6%DD%C0%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DFs%E3%E7%FB%FC%F3%B2%FD%B2%E1%FD%F4%E6%E5%F3%E0%F7%B2%E3%E7%F7%B2%F7%E1%E6s%B2%F3%B2%FE%F3%B2%F7%E1%F1%E7%F1%FA%F3%B2%F6%F7%B2%E2%F7%E6%FB%F1%FB%FD%FC%F7%E1%B2%E2%F3%E0%F3%B2%FD%F4%E0%F7%F1%F7%E0%B2%E7%FC%B2%E1%F7%E0%E4%FB%F1%FB%FD%B2%FD%B2%F3%E0%F1%FA%FB%E4%FD%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C2%C0%DD%C6%DD%D1%DD%DE%DD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D1%FD%FC%F8%E7%FC%E6%FD%B2%F6%F7%B2%E0%F7%F5%FE%F3%E1%B2%EB%B2%FC%FD%E0%FF%F3%E1%B2%E3%E7%F7%B2%E2%F7%E0%FF%FB%E6%F7%FC%B2%F3%B2%F6%FD%E1%B2%F7%E3%E7%FB%E2%FD%E1%B2%F6%F7%B2%E7%FC%F3%B2%E0%F7%F6%B2%CE%B0%FA%F3%F0%FE%F3%E0%B2%F7%FE%B2%FF%FB%E1%FF%FD%B2%FB%F6%FB%FD%FF%F3%CE%B0%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C2%C7%D7%C0%C6%DD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DCh%FF%F7%E0%FD%B2%FEa%F5%FB%F1%FD%B2%BA%F1%FD%FF%FD%B2%F7%FE%B2%AA%A2%BE%B2%A0%A3%B2%FD%B2%A0%A0%BB%B2%E3%E7%F7%B2%FB%F6%F7%FC%E6%FB%F4%FB%F1%F3%B2%F7%FE%B2%F1%F3%FC%F3%FE%B2%F6%F7%B2%F1%FD%FF%E7%FC%FB%F1%F3%F1%FBa%FC%B2%F6%F7%B2%E7%FC%B2%E1%F7%E0%E4%FB%F1%FB%FD%B2%FB%FC%F4%FD%E0%FFs%E6%FB%F1%FD%B2%F1%FD%FC%F1%E0%F7%E6%FD%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D6%DA%D1%C2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C1%F7%E0%E4%FB%F1%FB%FD%B2%E3%E7%F7%B2%F3%E7%E6%FD%FF%F3%E6%FB%E8%F3%B2%FE%F3%B2%F1%FD%FC%F4%FB%F5%E7%E0%F3%F1%FBa%FC%B2%F6%F7%B2%E0%F7%F6%B2%F3%E1%FB%F5%FC%F3%FC%F6%FD%B2%F6%FB%E0%F7%F1%F1%FB%FD%FC%F7%E1%B2%DB%C2%B2%F6%F7%B2%F4%FD%E0%FF%F3%B2%F6%FB%FCs%FF%FB%F1%F3%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D6%DD%C0%D3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%D3%F1%E0a%FC%FB%FF%FD%B2%F6%F7%B2%FE%F3%E1%B2%F1%E7%F3%E6%E0%FD%B2%F4%F3%E1%F7%E1%B2%BA%D6%FB%E1%F1%FD%E4%F7%E0%BE%B2%DD%F4%F4%F7%E0%BE%B2%C0%F7%E3%E7%F7%E1%E6%BE%B2%D3%F1%F9%FC%FD%E5%FE%F7%F6%F5%FF%F7%FC%E6%BB%B2%E2%F3%E0%F3%B2%FE%F3%B2%F3%E1%FB%F5%FC%F3%F1%FBa%FC%B2%F6%F7%B2%E7%FC%F3%B2%DB%C2%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D1%DD%DC%D1%D7%C1%DB%DD%DC%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C6%FB%F7%FF%E2%FD%B2%E6%F7%FF%E2%FD%E0%F3%FE%B2%F6%E7%E0%F3%FC%E6%F7%B2%F7%FE%B2%F1%E7%F3%FE%B2%E7%FC%B2%F7%E3%E7%FB%E2%FD%B2%E2%E7%F7%F6%F7%B2%E7%E6%FB%FE%FB%E8%F3%E0%B2%E7%FC%F3%B2%F6%FB%E0%F7%F1%F1%FBa%FC%B2%DB%C2%B2%E2%E0%F7%E1%E6%F3%F6%F3%B2%E2%FD%E0%B2%F7%FE%B2%E1%F7%E0%E4%FB%F6%FD%E0%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D6%DC%C1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C1%FB%E1%E6%F7%FF%F3%B2%F6%FB%E1%E6%E0%FB%F0%E7%FB%F6%FD%B2%F7%FC%F1%F3%E0%F5%F3%F6%FD%B2%F6%F7%B2%E6%E0%F3%F6%E7%F1%FB%E0%B2%FC%FD%FF%F0%E0%F7%E1%B2%FE%F7%F5%FB%F0%FE%F7%E1%B2%E2%FD%E0%B2%FA%E7%FF%F3%FC%FD%E1%B2%F3%B2%F6%FB%E0%F7%F1%F1%FB%FD%FC%F7%E1%B2%DB%C2%B2%FC%E7%FF%7B%E0%FB%F1%F3%E1%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D6%DD%DF%DB%DC%DB%DD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DB%F6%F7%FC%E6%FB%F4%FB%F1%F3%F6%FD%E0%B2%F3%FE%F4%F3%FC%E7%FF%7B%E0%FB%F1%FD%B2h%FC%FB%F1%FD%B2%F6%F7%B2%E7%FC%B2%E0%F7%F1%E7%E0%E1%FD%B2%F7%FC%B2%FE%F3%B2%E0%F7%F6%B2%BA%F7%F8%F7%FF%E2%FE%FD%A8%B2%F5%FD%FD%F5%FE%F7%BC%F1%FD%FF%BB%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D6%DB%C0%D7%D1%C6%D3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C6%FB%E2%FD%B2%F6%F7%B2%E0%F7%E1%FD%FE%E7%F1%FBa%FC%B2%D6%DC%C1%B2%E3%E7%F7%B2%F1%FD%FC%E4%FB%F7%E0%E6%F7%B2%E7%FC%B2%FC%FD%FF%F0%E0%F7%B2%F6%F7%B2%F6%FD%FF%FB%FC%FB%FD%B2%F7%FC%B2%E7%FC%F3%B2%F6%FB%E0%F7%F1%F1%FBa%FC%B2%DB%C2%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DB%DC%C4%D7%C0%C1%D3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C6%FB%E2%FD%B2%F6%F7%B2%E0%F7%E1%FD%FE%E7%F1%FBa%FC%B2%D6%DC%C1%B2%E3%E7%F7%B2%F3%E4%F7%E0%FB%F5%E7%F3%B2%F7%FE%B2%FC%FD%FF%F0%E0%F7%B2%F6%F7%B2%F6%FD%FF%FB%FC%FB%FD%B2%F3%B2%E2%F3%E0%E6%FB%E0%B2%F6%F7%B2%E7%FC%F3%B2%F6%FB%E0%F7%F1%F1%FBa%FC%B2%DB%C2%B2%F1%FD%FC%FD%F1%FB%F6%F3%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D4%C6%C2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%F1%FEs%E1%FB%F1%FD%B2%E7%E6%FB%FE%FB%E8%F3%F6%FD%B2%F7%EA%F1%FE%E7%E1%FB%E4%F3%FF%F7%FC%E6%F7%B2%E2%F3%E0%F3%B2%FE%F3%B2%E6%E0%F3%FC%E1%F4%F7%E0%F7%FC%F1%FB%F3%B2%BA%E1%E7%F0%FB%F6%F3%B2%EB%B2%F0%F3%F8%F3%F6%F3%BB%B2%F6%F7%B2%F3%E0%F1%FA%FB%E4%FD%E1%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C2%D3%C1%DB%C4%DD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DF%FD%F6%FD%B2%F6%F7%B2%E6%E0%F3%FC%E1%F4%F7%E0%F7%FC%F1%FB%F3%B2%F6%F7%B2%F3%E0%F1%FA%FB%E4%FD%E1%B2%F6%FD%FC%F6%F7%B2%F7%FE%B2%F1%FE%FB%F7%FC%E6%F7%B2%FB%FC%FB%F1%FB%F3%B2%FE%F3%E1%B2%F1%FD%FC%F7%EA%FB%FD%FC%F7%E1%B2%E2%F3%E0%F3%B2%F7%E4%FB%E6%F3%E0%B2%F0%FE%FD%E3%E7%F7%FD%E1%B2%F6%F7%FE%B2%F1%FD%E0%E6%F3%F4%E7%F7%F5%FD%E1%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D3%D1%C6%DB%C4%DD%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DF%FD%F6%FD%B2%F6%F7%B2%E6%E0%F3%FC%E1%F4%F7%E0%F7%FC%F1%FB%F3%B2%F6%F7%B2%F3%E0%F1%FA%FB%E4%FD%E1%B2%F6%FD%FC%F6%F7%B2%F7%E1%B2%F7%FE%B2%E1%F7%E0%E4%FB%F6%FD%E0%B2%E3%E7%FB%F7%FC%B2%FB%FC%FB%F1%FB%F3%B2%FE%F3%B2%F1%FD%FC%F7%EA%FBa%FC%B2%F6%F7%B2%F6%F3%E6%FD%E1%B2%FA%F3%F1%FB%F3%B2%F7%FE%B2%F1%FE%FB%F7%FC%E6%F7%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C1%DF%C6%C2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%E7%E6%FB%FE%FB%E8%F3%F6%FD%B2h%FC%FB%F1%F3%FF%F7%FC%E6%F7%B2%E2%F3%E0%F3%B2%F7%FE%B2%F7%FC%E4%7F%FD%B2%EB%B2%F7%FC%E0%E7%E6%F3%FF%FB%F7%FC%E6%FD%B2%F6%F7%B2%F1%FD%E0%E0%F7%FD%E1%B2%F7%FE%F7%F1%E6%E0a%FC%FB%F1%FD%E1%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C2%DD%C2%A1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%F6%F7%B2%E0%F7%F1%F7%E2%F1%FBa%FC%B2%E3%E7%F7%B2%F6%F7%E1%F1%F3%E0%F5%F3%B2%FE%FD%E1%B2%F1%FD%E0%E0%F7%FD%E1%B2%F3%FE%B2%F7%E3%E7%FB%E2%FD%B2%FE%FD%F1%F3%FE%B2%EB%B2%E1%E7%F7%FE%F7%B2%F0%FD%E0%E0%F3%E0%FE%FD%E1%B2%F6%F7%FE%B2%E1%F7%E0%E4%FB%F6%FD%E0%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DB%DF%D3%C2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%F6%F7%B2%E0%F7%F1%F7%E2%F1%FBa%FC%B2%E3%E7%F7%B2%E2%F7%E0%FF%FB%E6%F7%B2%E1%FB%FC%F1%E0%FD%FC%FB%E8%F3%E0%B2%FE%FD%E1%B2%FF%F7%FC%E1%F3%F8%F7%E1%BE%B2%FF%F3%FC%E6%F7%FC%FB%7B%FC%F6%FD%FE%FD%E1%B2%F7%FC%B2%F7%FE%B2%E1%F7%E0%E4%FB%F6%FD%E0%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DF%C6%D3%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C1%FB%F5%FE%F3%E1%B2%F6%F7%FE%B2%CE%B0%D3%F5%F7%FC%E6%F7%B2%F6%F7%B2%C6%E0%F3%FC%E1%F4%F7%E0%F7%FC%F1%FB%F3%B2%F6%F7%B2%D1%FD%E0%E0%F7%FD%CE%B0%BE%B2%F7%E1%B2%F6%F7%F1%FB%E0%BE%B2%F7%FE%B2%E1%FD%F4%E6%E5%F3%E0%F7%B2%E3%E7%F7%B2%FA%F3%F1%F7%B2%F6%F7%B2%E1%F7%E0%E4%FB%F6%FD%E0%B2%F7%FC%E0%E7%E6%F3%FC%F6%FD%B2%FE%FD%E1%B2%FF%F7%FC%E1%F3%F8%F7%E1%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DA%C6%C6%C2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%F4%E7%FC%F6%F3%FF%F7%FC%E6%F3%FE%B2%E2%F3%E0%F3%B2%F7%FE%B2%FB%FC%E6%F7%E0%F1%F3%FF%F0%FB%FD%B2%F6%F7%B2%F6%F3%E6%FD%E1%BE%B2%FA%FB%E2%F7%E0%E6%F7%EA%E6%FD%B2%EB%B2%E4%FB%E1%E7%F3%FE%FB%E8%F3%F1%FBa%FC%B2%F6%F7%B2%E2s%F5%FB%FC%F3%E1%B2%E5%F7%F0%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%DA%C6%C6%C2%C1%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C4%F7%E0%E1%FBa%FC%B2%E1%F7%F5%E7%E0%F3%B2%F6%F7%FE%B2%E2%E0%FD%E6%FD%F1%FD%FE%FD%B2%E5%F7%F0%B2%E3%E7%F7%B2%E7%E6%FB%FE%FB%E8%F3%B2%F1%F7%E0%E6%FB%F4%FB%F1%F3%F6%FD%E1%B2%E2%F3%E0%F3%B2%F1%FB%F4%E0%F3%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E6%E0%F3%FC%E1%F4%F7%E0%FB%F6%F3%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%D5%D7%C6%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%DF%7B%E6%FD%F6%FD%B2%DA%C6%C6%C2%B2%E7%E6%FB%FE%FB%E8%F3%F6%FD%B2%E2%FD%E0%B2%FE%FD%E1%B2%FC%F3%E4%F7%F5%F3%F6%FD%E0%F7%E1%B2%E2%F3%E0%F3%B2%E1%FD%FE%FB%F1%FB%E6%F3%E0%B2%EB%B2%FD%F0%E6%F7%FC%F7%E0%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%F6%F7%B2%E7%FC%F3%B2%E2s%F5%FB%FC%F3%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C1%C1%DA%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%E3%E7%F7%B2%E2%F7%E0%FF%FB%E6%F7%B2%F7%FE%B2%F3%F1%F1%F7%E1%FD%B2%E0%F7%FF%FD%E6%FD%B2%E1%F7%F5%E7%E0%FD%B2%EB%B2%F1%FB%F4%E0%F3%F6%FD%B2%E2%FD%E0%B2%FE%7F%FC%F7%F3%B2%F6%F7%B2%F1%FD%FF%F3%FC%F6%FD%E1%B2%BA%E6%F7%E0%FF%FB%FC%F3%FE%BB%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C6%D7%DE%DC%D7%C6%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%E0%F7%FF%FD%E6%FD%B2%E2%FD%E0%B2%F1%FD%FC%E1%FD%FE%F3%B2%FF%E7%EB%B2%F3%FC%E6%FB%F5%E7%FD%B2%EB%B2%FC%FD%B2%F1%FB%F4%E0%F3%F6%FD%B2%BA%FA%FD%EB%B2%F7%FC%B2%F6%7F%F3%B2%F6%F7%E1%F3%F1%FD%FC%E1%F7%F8%F3%F6%FD%BB%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%BE%E9%B0%E5%FD%E0%F6%B0%A8%B0%C0%D6%C2%B0%BE%B0%F6%F7%F4%FB%FC%FB%E6%FB%FD%FC%B0%A8%B0%C2%E0%FD%E6%FD%F1%FD%FE%FD%B2%FC%F3%E6%FB%E4%FD%B2%F6%F7%B2%C5%FB%FC%F6%FD%E5%E1%B2%E2%F3%E0%F3%B2%F1%FD%FC%F7%F1%E6%F3%E0%E1%F7%B2%F3%FE%B2%F7%FC%E6%FD%E0%FC%FD%B2%F5%E0s%F4%FB%F1%FD%B2%BA%F7%E1%F1%E0%FB%E6%FD%E0%FB%FD%BB%B2%F6%F7%B2%FD%E6%E0%FD%B2%F7%E3%E7%FB%E2%FD%B2%F3%B2%F6%FB%E1%E6%F3%FC%F1%FB%F3%BC%B0%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%C1%FA%FD%E5%B0%A8%FC%E7%FE%FE%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%FA%F3%E1%D0%F3%F1%F9%B0%A8%E6%E0%E7%F7%BE%B0%E7%E0%FE%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%FE%F6%F7%B0%A8%E6%E0%E7%F7%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%F7%F3%A7%A2%A3%AA%AA%A0%BF%F4%AA%AA%F0%BF%A6%AA%A2%A7%BF%F0%A4%A5%F6%BF%A1%A6%F0%AB%A4%A0%F0%A6%A4%A0%AA%F7%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%A3%A2%A2%B0%BE%B0%F6%FB%F4%F4%FB%F1%E7%FE%E6%EB%B0%A8%B0%A3%A2%A2%B0%BE%B0%E6%FB%FF%F7%B0%A8%B0%A2%B0%BE%B0%F3%E7%E6%FA%FD%E0%D0%F3%F1%F9%DB%FF%F3%F5%F7%B0%A8%B0%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%A5%A5%A0%A2%A2%A0%A4%A7%A7%A1%AA%BF%FE%A7%E8%F3%E7%E0%A7%FE%E2%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F6%FB%F1%F3%E6%F7%C5%FD%E0%F6%B0%A8%B0%C2%E0%FD%E2%FD%E0%F1%FB%FD%FC%F3%B2%E7%FC%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%FD%B2%F7%EA%E2%E0%F7%E1%FBa%FC%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C0%F7%E3%E7%FB%E0%F7%F6%D3%F1%F1%F7%E1%E1%D9%F7%EB%B0%A8%B0%D7%E1%B2%FC%F7%F1%F7%E1%F3%E0%FB%FD%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B2%E1%FB%FC%B2%FB%FFs%F5%F7%FC%F7%E1%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B03%D0%FB%F7%FC%B3%B0%BE%B0%FF%F5%E1%D3%FE%FE%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B03%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B2%FE%F3%E1%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%C5%E0%FD%E6%F7%B0%A8%B0%D7%E1%F1%E0%FB%F0%F7%B2%FE%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%EB%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C0%F7%E1%E2%FD%FC%F6%F7%E0%BC%B2%C1%FB%B2%F6%E7%F6%F3%E1%BE%B2%E2%E7%FE%E1%F3%B2%F7%FC%B2%C1%F7%F5%E7%FB%E0%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%DE%FD%F3%F6%FB%FC%F5%B0%A8%B0%D1%F3%E0%F5%F3%FC%F6%FD%BC%B2%D7%E1%E2%F7%E0%F7%BE%B2%E2%FD%E0%B2%F4%F3%E4%FD%E0%BC%BC%BC%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D1%FD%E0%E0%F7%F1%E6%B0%A8%B0%D1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%DB%FC%F1%FD%E0%E0%F7%F1%E6%B0%A8%B0%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%E0%E7%F1%FB%F5%E0%F3%FF%F3%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%B2%FE%F3%E1%B2%E1%FD%FE%E7%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%C0%F7%F0%FD%FD%E6%B0%A8%B0%D8%E7%F5%F3%E0%B2%FD%E6%E0%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B0%D7%FE%B2%F8%E7%F7%F5%FD%B2%FA%F3%B2%E6%F7%E0%FF%FB%FC%F3%F6%FD%BC%B2%C6%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F7%E1%B2%B7%E1%BC%B2%D3%F1%FB%F7%E0%E6%FD%E1%A8%B2%B7%E1%B2%F6%F7%B2%B7%E1%BC%B0%BE%B0%FF%E1%F5%C1%F7%FE%F7%F1%E6%C5%FD%E0%F6%B0%A8%B0%DA%F3%E8%B2%F1%FE%FB%F1%B2%F7%FC%B2%F7%FE%B2%F1%E7%F3%F6%E0%F3%F6%FD%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%F3%FE%F3%F0%E0%F3%B2%E2%F3%E0%F3%B2%E4%F7%E0%B2%FE%F3%B2%F6%F7%F4%FB%FC%FB%F1%FBa%FC%B0%BE%B0%FF%E1%F5%DA%FD%E0%FB%E8%FD%FC%E6%F3%FE%E1%B0%A8%B0%DA%FD%E0%FB%E8%FD%FC%E6%F3%FE%F7%E1%B0%BE%B0%FF%E1%F5%C4%F7%E0%E6%FB%F1%F3%FE%E1%B0%A8%B0%C4%F7%E0%E6%FB%F1%F3%FE%F7%E1%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%D6%F7%F4%FB%FC%FB%E6%FB%FD%FC%E1%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%BD%FD%F1%E7%FE%E6%F3%E0%B2%F6%F7%F4%FB%FC%FB%F1%FB%FD%FC%F7%E1%B0%BE%B0%FF%E1%F5%C1%FA%FD%E5%D0%F3%F1%F9%B0%A8%B0%DF%FD%E1%E6%E0%F3%E0%BD%FD%F1%E7%FE%E6%F3%E0%B2%FB%FF%F3%F5%F7%FC%B2%F6%F7%B2%F4%FD%FC%F6%FD%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%C5%FD%E0%F6%B0%A8%B0%C2%F3%FE%F3%F0%E0%F3%B0%EF%EF</div>
+            
+            
+            
+            
+            <div class="crucigrama-bns js-hidden">Su navegador no es compatible con esta herramienta.</div>
+        </div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777200873170-hz5l8uxvh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica y fichero fuente</pageName>
+  <odeNavStructureOrder>18</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica y fichero fuente</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica y fichero fuente</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777200873170-hz5l8uxvh</odePageId>
+      <odeBlockId>block-1777200961771-frjxdomj0</odeBlockId>
+      <blockName>Guía didáctica y fichero fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777200873170-hz5l8uxvh</odePageId>
+          <odeBlockId>block-1777200961771-frjxdomj0</odeBlockId>
+          <odeIdeviceId>idevice-1777200961770-6tz6nrr2m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;"><strong>   Título del REA:</strong> Gamificando los servicios en red</p>
+<p style="text-align: left;"><strong>   Materia:</strong> Servicios en red</p>
+<p style="text-align: left;"><strong>   Nivel:</strong> Ciclo Formativo de Grado Medio "Sistemas Microinformáticos y Redes"</p>
+<p style="text-align: left;"><strong>   Temporalización:</strong> 10 jornadas de clase</p>
+<p style="text-align: left;"><strong>   Autoría:</strong> Joaquín L. Jiménez Vega</p>
+<p style="text-align: left;"><strong>   Producto final:</strong> Los alumnos prepararán una serie de trabajos relacionados con cada uno de los servicios. A modo de conclusión, completarán el crucigrama con los conceptos más importantes</p>
+<div class="exe-fx exe-tabs">
+<h2 style="text-align: justify;">Objetivos didácticos</h2>
+<ul>
+<li>Mejorar de la motivación del alumnado para el desarrollo de esta materia al convertir el proceso de aprendizaje en algo atractivo y desafiante.</li>
+<li>Incrementar la participación del alumnado de forma activa en el desarrollo de las tareas, involucrándolos en actividades interactivas y dinámicas que potencien la implicación sobre su propio aprendizaje.</li>
+<li>Reforzar la adquisición de conocimientos de un contenido clave para construir muchos posteriores de esta materia concreta, ofreciendo un aprendizaje más efectivo y duradero.</li>
+<li>Desarrollo de habilidades de manera práctica y significativa, tales como la resolución de problemas, la toma de decisiones, el pensamiento crítico, la creatividad y la colaboración.</li>
+<li>Mejora del trabajo en equipo permitiendo al alumnado interactuar, comunicarse y cooperar entre sí, favoreciendo el aprendizaje social y el desarrollo de habilidades de colaboración.</li>
+<li>Conseguir un seguimiento más efectivo del progreso del alumnado, facilitando la identificación de áreas de mejora y la personalización de la enseñanza.</li>
+</ul>
+<h2 style="text-align: justify;">Contenidos</h2>
+<p>1. Introducción a los Servicios en Red</p>
+<p>- Concepto de servicio en red.<br />- El modelo Cliente-Servidor.<br />- Importancia de los protocolos y puertos de comunicación.<br /></p>
+<p>2. Servicio DHCP (Configuración Dinámica de Host)</p>
+<p>- Concepto y función del protocolo DHCP.<br />- Proceso DORA (Discover, Offer, Request, Acknowledgment).<br />- Conceptos clave: Ámbito, concesión y exclusiones.<br /></p>
+<p>3. Servicio DNS (Sistema de Nombres de Dominio)</p>
+<p>- Funcionamiento de la traducción de nombres a direcciones IP.<br />- Estructura jerárquica (Raíz, TLD, FQDN).<br />- Resolución directa e inversa.<br /></p>
+<p>4. Servicio FTP (Transferencia de Archivos)</p>
+<p>- Funcionamiento básico del intercambio de ficheros.<br />- Puertos de control (21) y de datos (20).<br />- Modos de conexión: Activo y Pasivo.<br />- Instalación y uso de un cliente FTP típico.<br /></p>
+<p>5. Servicio de Correo Electrónico</p>
+<p>- Protocolos de envío y enrutamiento (SMTP - Puertos 25/587).<br />- Protocolos de recepción y lectura (POP3 - Puerto 110, IMAP - Puerto 143).<br />- Agentes del servicio (MUA, MTA, MDA).<br />- Instalación de un servicio de correo electrónico (ej. hMailServer).<br /></p>
+<p>6. Servicio Web (HTTP/HTTPS)</p>
+<p>- Funcionamiento del protocolo de transferencia de hipertexto (Puertos 80 y 443).<br />- Métodos de petición (GET / POST).<br />- Reconocimiento de mensajes y códigos de estado (ej. 200 OK, 404 Not Found, 500 Error).<br /></p>
+<p>7. Acceso y Administración Remota</p>
+<p>- Concepto de gestión de servidores a distancia.<br />- Administración por línea de comandos (CLI): SSH (Puerto 22) y Telnet (Puerto 23).<br />- Administración mediante entorno gráfico (GUI): RDP (Puerto 3389) y VNC.</p>
+<h2 style="text-align: justify;">Metodología</h2>
+<ul></ul>
+<p style="text-align: justify;">Las metodologías trabajadas en este REA son principalmente: </p>
+<ul>
+<li style="text-align: justify;"><strong>Gamificación:</strong> El enfoque basado en la gamificación y la simulación en esta unidad introductoria de Servicios en Red (como refleja tu planificación con la "simulación de comportamiento" en el servicio DNS o el uso de dinámicas interactivas) responde a razones pedagógicas muy claras y efectivas, especialmente para el perfil del alumnado de Formación Profesional (2º de SMR). </li>
+<li style="text-align: justify;"><strong>Aprendizaje basado en proyectos (ABP)</strong>: Se plantean varias actividades en las que se manifiesta el trabajo en equipo, permitiendo desarrollar una metodología de trabajo por proyectos.</li>
+</ul>
+<h2 style="text-align: justify;">Orientaciones didácticas</h2>
+<p>La <strong>temporalización</strong> de 10 sesiones se organizaría de la siguiente forma:</p>
+<ul>
+<li><strong>Sesión 1: El inicio de todo – Protocolo DHCP </strong><br />Objetivo: Comprender cómo los equipos obtienen su configuración de red automáticamente.<br /></li>
+<li><strong>Sesión 2: ¿Quién es quién? – Servicio DNS (Parte I)</strong><br />Objetivo: Introducir el sistema de nombres de dominio y la jerarquía de la red.<br /></li>
+<li><strong>Sesión 3: Jugando con la Red – Servicio DNS (Parte II)</strong> <br />Objetivo: Interiorizar el flujo de peticiones DNS.<br /></li>
+<li><strong>Sesión 4: Sesión 4: Moviendo archivos – Servicio FTP (Parte I) </strong><br />Objetivo: Entender la transferencia de ficheros y los modos activo/pasivo.</li>
+<li><strong>Sesión 5: Manos a la obra – Servicio FTP (Parte II)</strong> <br />Objetivo: Uso práctico de herramientas de transferencia.<br /></li>
+<li><strong>Sesión 6: El buzón digital – Servicio de Correo (Funcionamiento)</strong> <br />Objetivo: Diferenciar entre protocolos de envío (SMTP) y recepción (POP/IMAP).<br /></li>
+<li><strong>Sesión 7: Mi propio servidor – Servicio de Correo (Instalación)</strong><br />Objetivo: Puesta en marcha de un servicio de mensajería.<br /></li>
+<li><strong>Sesión 8: Navegando por la Red – Servicio HTTP (Introducción)</strong><br />Objetivo: Comprender la base de la navegación web.<br /></li>
+<li><strong>Sesión 9: Bajo el capó de la Web – Servicio HTTP (Mensajes y Códigos)</strong> <br />Objetivo: Analizar la comunicación técnica entre navegador y servidor.<br /></li>
+<li><strong>Sesión 10: Control a distancia – Acceso y Administración Remota</strong> <br />Objetivo: Aprender a gestionar sistemas sin estar presentes físicamente.<br /></li>
+</ul>
+<h2 style="text-align: justify;">Criterios de evaluación</h2>
+<p>Los criterios de evaluación se engloban dentro de los siguientes resultados de aprendizaje</p>
+<p>RA1: "Instala servicios de configuración dinámica describiendo sus características y aplicaciones" </p>
+<ul>
+<li>
+<p>a) Se ha reconocido el funcionamiento de los mecanismos automatizados de configuración de los parámetros de red.</p>
+</li>
+</ul>
+<p>RA2: "Instala servicios de resolución de nombres, describiendo sus características y aplicaciones" </p>
+<ul>
+<li>a) Se han identificado y descrito escenarios en los que surge la necesidad de un servicio de resolución de nombres</li>
+<li>g) Se ha trabajado en grupo para realizar transferencias de zona entre dos o más servidores</li>
+</ul>
+<p>RA3: "Instala servicios de transferencia de ficheros, describiendo sus características y aplicaciones" </p>
+<ul>
+<li>a) Se ha establecido la utilidad y modo de operación del servicio de transferencia de ficheros</li>
+<li>b) Se ha instalado un servicio de transferencia de ficheros</li>
+</ul>
+<p>RA5: "Gestiona servidores web identificando requerimientos de utilización y aplicando criterios de configuración" </p>
+<ul>
+<li>a) Se han descrito los fundamentos y protocolos en los que se basa el funcionamiento de un servidor web.<br /></li>
+</ul>
+<p>RA6: "Gestiona métodos de acceso remoto describiendo sus características e instalando los servicios correspondientes" </p>
+<ul>
+<li>a) Se han descrito métodos de acceso y administración remota de sistemas<br /> </li>
+</ul>
+<p> </p>
+<p> </p>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777200961770-6tz6nrr2m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\"><strong>   Título del REA:</strong> Gamificando los servicios en red</p>\n<p style=\"text-align: left;\"><strong>   Materia:</strong> Servicios en red</p>\n<p style=\"text-align: left;\"><strong>   Nivel:</strong> Ciclo Formativo de Grado Medio \"Sistemas Microinformáticos y Redes\"</p>\n<p style=\"text-align: left;\"><strong>   Temporalización:</strong> 10 jornadas de clase</p>\n<p style=\"text-align: left;\"><strong>   Autoría:</strong> Joaquín L. Jiménez Vega</p>\n<p style=\"text-align: left;\"><strong>   Producto final:</strong> Los alumnos prepararán una serie de trabajos relacionados con cada uno de los servicios. A modo de conclusión, completarán el crucigrama con los conceptos más importantes</p>\n<div class=\"exe-fx exe-tabs\">\n<h2 style=\"text-align: justify;\">Objetivos didácticos</h2>\n<ul>\n<li>Mejorar de la motivación del alumnado para el desarrollo de esta materia al convertir el proceso de aprendizaje en algo atractivo y desafiante.</li>\n<li>Incrementar la participación del alumnado de forma activa en el desarrollo de las tareas, involucrándolos en actividades interactivas y dinámicas que potencien la implicación sobre su propio aprendizaje.</li>\n<li>Reforzar la adquisición de conocimientos de un contenido clave para construir muchos posteriores de esta materia concreta, ofreciendo un aprendizaje más efectivo y duradero.</li>\n<li>Desarrollo de habilidades de manera práctica y significativa, tales como la resolución de problemas, la toma de decisiones, el pensamiento crítico, la creatividad y la colaboración.</li>\n<li>Mejora del trabajo en equipo permitiendo al alumnado interactuar, comunicarse y cooperar entre sí, favoreciendo el aprendizaje social y el desarrollo de habilidades de colaboración.</li>\n<li>Conseguir un seguimiento más efectivo del progreso del alumnado, facilitando la identificación de áreas de mejora y la personalización de la enseñanza.</li>\n</ul>\n<h2 style=\"text-align: justify;\">Contenidos</h2>\n<p>1. Introducción a los Servicios en Red</p>\n<p>- Concepto de servicio en red.<br />- El modelo Cliente-Servidor.<br />- Importancia de los protocolos y puertos de comunicación.<br /></p>\n<p>2. Servicio DHCP (Configuración Dinámica de Host)</p>\n<p>- Concepto y función del protocolo DHCP.<br />- Proceso DORA (Discover, Offer, Request, Acknowledgment).<br />- Conceptos clave: Ámbito, concesión y exclusiones.<br /></p>\n<p>3. Servicio DNS (Sistema de Nombres de Dominio)</p>\n<p>- Funcionamiento de la traducción de nombres a direcciones IP.<br />- Estructura jerárquica (Raíz, TLD, FQDN).<br />- Resolución directa e inversa.<br /></p>\n<p>4. Servicio FTP (Transferencia de Archivos)</p>\n<p>- Funcionamiento básico del intercambio de ficheros.<br />- Puertos de control (21) y de datos (20).<br />- Modos de conexión: Activo y Pasivo.<br />- Instalación y uso de un cliente FTP típico.<br /></p>\n<p>5. Servicio de Correo Electrónico</p>\n<p>- Protocolos de envío y enrutamiento (SMTP - Puertos 25/587).<br />- Protocolos de recepción y lectura (POP3 - Puerto 110, IMAP - Puerto 143).<br />- Agentes del servicio (MUA, MTA, MDA).<br />- Instalación de un servicio de correo electrónico (ej. hMailServer).<br /></p>\n<p>6. Servicio Web (HTTP/HTTPS)</p>\n<p>- Funcionamiento del protocolo de transferencia de hipertexto (Puertos 80 y 443).<br />- Métodos de petición (GET / POST).<br />- Reconocimiento de mensajes y códigos de estado (ej. 200 OK, 404 Not Found, 500 Error).<br /></p>\n<p>7. Acceso y Administración Remota</p>\n<p>- Concepto de gestión de servidores a distancia.<br />- Administración por línea de comandos (CLI): SSH (Puerto 22) y Telnet (Puerto 23).<br />- Administración mediante entorno gráfico (GUI): RDP (Puerto 3389) y VNC.</p>\n<h2 style=\"text-align: justify;\">Metodología</h2>\n<ul></ul>\n<p style=\"text-align: justify;\">Las metodologías trabajadas en este REA son principalmente: </p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Gamificación:</strong> El enfoque basado en la gamificación y la simulación en esta unidad introductoria de Servicios en Red (como refleja tu planificación con la \"simulación de comportamiento\" en el servicio DNS o el uso de dinámicas interactivas) responde a razones pedagógicas muy claras y efectivas, especialmente para el perfil del alumnado de Formación Profesional (2º de SMR). </li>\n<li style=\"text-align: justify;\"><strong>Aprendizaje basado en proyectos (ABP)</strong>: Se plantean varias actividades en las que se manifiesta el trabajo en equipo, permitiendo desarrollar una metodología de trabajo por proyectos.</li>\n</ul>\n<h2 style=\"text-align: justify;\">Orientaciones didácticas</h2>\n<p>La <strong>temporalización</strong> de 10 sesiones se organizaría de la siguiente forma:</p>\n<ul>\n<li><strong>Sesión 1: El inicio de todo – Protocolo DHCP </strong><br />Objetivo: Comprender cómo los equipos obtienen su configuración de red automáticamente.<br /></li>\n<li><strong>Sesión 2: ¿Quién es quién? – Servicio DNS (Parte I)</strong><br />Objetivo: Introducir el sistema de nombres de dominio y la jerarquía de la red.<br /></li>\n<li><strong>Sesión 3: Jugando con la Red – Servicio DNS (Parte II)</strong> <br />Objetivo: Interiorizar el flujo de peticiones DNS.<br /></li>\n<li><strong>Sesión 4: Sesión 4: Moviendo archivos – Servicio FTP (Parte I) </strong><br />Objetivo: Entender la transferencia de ficheros y los modos activo/pasivo.</li>\n<li><strong>Sesión 5: Manos a la obra – Servicio FTP (Parte II)</strong> <br />Objetivo: Uso práctico de herramientas de transferencia.<br /></li>\n<li><strong>Sesión 6: El buzón digital – Servicio de Correo (Funcionamiento)</strong> <br />Objetivo: Diferenciar entre protocolos de envío (SMTP) y recepción (POP/IMAP).<br /></li>\n<li><strong>Sesión 7: Mi propio servidor – Servicio de Correo (Instalación)</strong><br />Objetivo: Puesta en marcha de un servicio de mensajería.<br /></li>\n<li><strong>Sesión 8: Navegando por la Red – Servicio HTTP (Introducción)</strong><br />Objetivo: Comprender la base de la navegación web.<br /></li>\n<li><strong>Sesión 9: Bajo el capó de la Web – Servicio HTTP (Mensajes y Códigos)</strong> <br />Objetivo: Analizar la comunicación técnica entre navegador y servidor.<br /></li>\n<li><strong>Sesión 10: Control a distancia – Acceso y Administración Remota</strong> <br />Objetivo: Aprender a gestionar sistemas sin estar presentes físicamente.<br /></li>\n</ul>\n<h2 style=\"text-align: justify;\">Criterios de evaluación</h2>\n<p>Los criterios de evaluación se engloban dentro de los siguientes resultados de aprendizaje</p>\n<p>RA1: \"Instala servicios de configuración dinámica describiendo sus características y aplicaciones\" </p>\n<ul>\n<li>\n<p>a) Se ha reconocido el funcionamiento de los mecanismos automatizados de configuración de los parámetros de red.</p>\n</li>\n</ul>\n<p>RA2: \"Instala servicios de resolución de nombres, describiendo sus características y aplicaciones\" </p>\n<ul>\n<li>a) Se han identificado y descrito escenarios en los que surge la necesidad de un servicio de resolución de nombres</li>\n<li>g) Se ha trabajado en grupo para realizar transferencias de zona entre dos o más servidores</li>\n</ul>\n<p>RA3: \"Instala servicios de transferencia de ficheros, describiendo sus características y aplicaciones\" </p>\n<ul>\n<li>a) Se ha establecido la utilidad y modo de operación del servicio de transferencia de ficheros</li>\n<li>b) Se ha instalado un servicio de transferencia de ficheros</li>\n</ul>\n<p>RA5: \"Gestiona servidores web identificando requerimientos de utilización y aplicando criterios de configuración\" </p>\n<ul>\n<li>a) Se han descrito los fundamentos y protocolos en los que se basa el funcionamiento de un servidor web.<br /></li>\n</ul>\n<p>RA6: \"Gestiona métodos de acceso remoto describiendo sus características e instalando los servicios correspondientes\" </p>\n<ul>\n<li>a) Se han descrito métodos de acceso y administración remota de sistemas<br /> </li>\n</ul>\n<p> </p>\n<p> </p>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777200873170-hz5l8uxvh</odePageId>
+      <odeBlockId>block-1777203206278-pjndg4uq1</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777200873170-hz5l8uxvh</odePageId>
+          <odeBlockId>block-1777203206278-pjndg4uq1</odeBlockId>
+          <odeIdeviceId>idevice-1777203206275-kfdll82rg</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td>Gamificando los servicios en red</td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td>
+<p>Este REA se fundamenta en trabajar activamente con el alumnado las bases de los servicios en red que se ven en el segundo curso del ciclo SMR. Se propone a modo de introducción al resto del contenido y se propone una actividad lúdica basada en gamificación para afianzar los conceptos</p>
+</td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td>Joaquín L. Jiménez Vega</td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="http://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
